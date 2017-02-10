@@ -15,3 +15,5 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 # Meetings
 - Meeting 1
 
+# References
+- [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
