@@ -11,3 +11,6 @@
 
 # Meetings
 - Meeting 1
+
+# References
+- [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
