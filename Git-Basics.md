@@ -114,7 +114,7 @@ git diff <SOURCE_BRANCH> <TARGET_BRANCH>
 In its simplest form, you can look at the repository history using `git log`.
 
 You can add a lot of parameters to make the log look like what you want.
-- To see only the commits of a certain author: `git log --author=smddzcy`.
+- To see only the commits of a certain author: `git log --author=smddzcy`
 - To see a very compressed log where each commit is one line: `git log --pretty=oneline`
 - To see an ASCII art tree of all the branches, decorated with the names of tags and branches: `git log --graph --oneline --decorate --all`
 - See only which files have changed: `git log --name-status`
