@@ -5,7 +5,7 @@
 - Onur Orhan
 - Uğurcan Arıkan
 - [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
-- Gökçe Uludoğan
+- [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
 - Hatice Esra Aydemir
 - Murat Toygar
 
