@@ -2,7 +2,7 @@
 
 - graduate of [Istanbul Lisesi](http://www.istanbullisesi.net/index.php/en/), sophomore student majoring in Computer Engineering at [Bogazici University](http://www.boun.edu.tr/en_US)
 - mainly interested in cryptology, cybersecurity, database systems, machine learning
-- been scouting since 2009 and currently a leader at [I.E.L. Sakarya Izcı Grubu](http://www.sakaryaizcigrubu.org/) 
+- been scouting since 2009 at [I.E.L. Sakarya Izcı Grubu](http://www.sakaryaizcigrubu.org/) 
 - love to travel, have hiked through more than 20 countries and still counting
 - besides English, also German and Spanish
 - doing some latin dances at [Budans](http://www.budans.boun.edu.tr/)
