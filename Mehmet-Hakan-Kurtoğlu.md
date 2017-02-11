@@ -6,6 +6,4 @@
 - love to travel, have hiked through more than 20 countries and still counting
 - besides English, also German and Spanish
 - doing some latin dances at [Budans](http://www.budans.boun.edu.tr/)
-
-#Contact
-[Mail](mailto:mehmet.kurtoglu2@boun.edu.tr), [Facebook](https://www.facebook.com/Havoklost), [GitHub](https://github.com/memhak), [Spotify](https://open.spotify.com/user/havoklost)
+- [Mail](mailto:mehmet.kurtoglu2@boun.edu.tr), [Facebook](https://www.facebook.com/Havoklost), [GitHub](https://github.com/memhak), [Spotify](https://open.spotify.com/user/havoklost)
