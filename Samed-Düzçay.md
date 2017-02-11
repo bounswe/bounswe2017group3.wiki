@@ -7,4 +7,5 @@
 # Contact
 - samedduzcay [at] gmail [dot] com
 - [Twitter](https://twitter.com/smddzcy)
+- [GitHub](https://github.com/smddzcy)
 - [Blog](http://www.smddzcy.com/)
