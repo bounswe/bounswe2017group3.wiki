@@ -7,7 +7,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - Mehmet Çalım
 - Onur Orhan
 - Uğurcan Arıkan
-- Mehmet Hakan Kurtoğlu
+- [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
 - Gökçe Uludoğan
 - Hatice Esra Aydemir
 - Murat Toygar
