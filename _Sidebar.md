@@ -3,7 +3,7 @@
 - Burak Tomruk
 - Mehmet Çalım
 - Onur Orhan
-- Uğurcan Arıkan
+- [Uğurcan Arıkan](https://github.com/bounswe/bounswe2017group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 - [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
 - [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
 - Hatice Esra Aydemir
