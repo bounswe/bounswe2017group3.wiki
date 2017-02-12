@@ -22,7 +22,7 @@ BM Student Lounge
 - Weekly meeting is decided to be on Friday, 5 pm.
 - Current tasks are distributed among group members.
 - Slack & whatsapp will be used to communicate.
-- There will be 2 times regularly in a week when issues are assigned to members
+- There will be 2 times regularly in a week when issues are assigned to members:
     - at the meeting on friday,
     - after lecture hour on tuesday.
 
