@@ -3,4 +3,4 @@ Api is the abbreviation of Application Programming interface. It allows users, w
 
 #Examples
 
-*[Google Cloud Translation API](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research/Google-Cloud-Translation-API)
+*[Google Cloud Translation API](https://github.com/bounswe/bounswe2017group3/wiki/Google-Cloud-Translation-API)
