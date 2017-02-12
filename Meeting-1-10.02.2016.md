@@ -1,7 +1,7 @@
 ## Before Meeting
--A whatsapp group is created to communicate.
--Group communicator is choosen. (Hatice Esra Aydemir)
--Github accounts are shared.
+- A whatsapp group is created to communicate.
+- Group communicator is choosen. (Hatice Esra Aydemir)
+- Github accounts are shared.
 ## Meeting Details
 ### Date&Time
 10.02.2016 17.00-18.00
@@ -21,6 +21,29 @@ BM Student Lounge
 |Özcan Burak Tomruk
 |Uğur Can Arıkan
 |}
+
+{|
+! Item
+! Amount
+! Cost
+|-
+|Orange
+|10
+|7.00
+|-
+|Bread
+|4
+|3.00
+|-
+|Butter
+|1
+|5.00
+|-
+!Total
+|
+|15.00
+|}
+
 ### Decisions
 - Weekly meeting is decided to be on Friday, 5 pm.
 - Current tasks are distributed among group members.
