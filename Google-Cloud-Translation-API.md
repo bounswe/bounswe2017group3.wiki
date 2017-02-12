@@ -48,3 +48,43 @@ gcloud auth print-access-token
 access_token
 ```
 
++ Use curl to make a v2 request, passing it the access token you printed, and the filename of the JSON request which is **translate-request.json**:
+
+```
+curl -s -k -H 'Content-Type: application/json' 
+
+    -H 'Authorization: Bearer access_token' 
+
+    'https://translation.googleapis.com/language/translate/v2' 
+
+    -d @translate-request.json
+
+```
+
+Then the response will be similar to:
+
+```
+{
+  
+   "data": {
+
+    "translations": [
+
+      {
+        "translatedText": "El zorro rápida saltó sobre el perro perezoso."
+      }
+
+    ]
+
+  }
+
+}
+```
+
+##References
+
++ [Cloud Translation API - Google Cloud Platform](https://cloud.google.com/translate/)
+
++ [Google Translate API - SDKs - Programmable Web](https://www.programmableweb.com/api/google-translate)
+
++ [Translation API - Quickstart - Google Cloud Platform](https://cloud.google.com/translate/docs/getting-started#make_a_translation_api_request)
