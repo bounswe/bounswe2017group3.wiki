@@ -23,8 +23,8 @@ BM Student Lounge
 - Current tasks are distributed among group members.
 - Slack & whatsapp will be used to communicate.
 - There will be 2 times regularly in a week when issues are assigned to members
-- - at the meeting on friday,
-- - after lecture hour on tuesday.
+    - at the meeting on friday,
+    - after lecture hour on tuesday.
 
 
 ## Action Points
