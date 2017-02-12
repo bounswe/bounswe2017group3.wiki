@@ -12,7 +12,7 @@
 BM Student Lounge
 
 ### Attendees
-|||
+||||
 | ------------- |-------------| -----|
 |Hatice Esra Aydemir |Gökçe Uludoğan |Murat Toygar|
 |Onur Orhan |Mehmet Çalım |Samed Düzçay|
