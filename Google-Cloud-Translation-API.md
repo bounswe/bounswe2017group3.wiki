@@ -23,3 +23,28 @@ Translation API can handle almost any volume without any problem. There is a gen
 Translation API charges on a per character basis, even if the character is multiple bytes.
 
 
+#How to make an API request
+
++ Create a JSON request file with the following text, and save it as a **translate-request.json** plain text file:
+
+```{
+'q': 'The quick brown fox jumped over the lazy dog.',
+'source': 'en',
+'target': 'es',
+'format': 'text'
+}```
+
+In this code snippet, 'q' refers to the source text, 'source' and 'target' means the source and the target language codes, in this case, English and Spanish respectively. Also, 'format' is specified as text.
+
++ Authenticate to your service account, passing the location of your service account key file: 
+
+```gcloud auth activate-service-account --key-file=```**```service-account-key-file```**
+
++ Obtain an authorization token using your service account:
+
+```
+gcloud auth print-access-token
+
+access_token
+```
+
