@@ -1,7 +1,7 @@
 # Group Members
 - [Samed Düzçay](https://github.com/bounswe/bounswe2017group3/wiki/Samed-D%C3%BCz%C3%A7ay)
 - [Burak Tomruk](https://github.com/bounswe/bounswe2017group3/wiki/Burak-Tomruk)
-- Mehmet Çalım
+- [Mehmet Çalım](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-%C3%87al%C4%B1m)
 - Onur Orhan
 - [Uğurcan Arıkan](https://github.com/bounswe/bounswe2017group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 - [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
