@@ -5,6 +5,9 @@ It automatically finds and locates human faces in visual media. A face is report
 
 #Barcode API
 Automatically detects any barcode or barcodes in real-time. It reads a variety of barcode formats from 1-D EAN and UPC to 2-D QR Codes and Data Matrices. It further parses data read automatically to supported formats.
+
 #Text API
+It recognizes texts in latin based languages, analyzes and represents structural objects like paragraphs,sentences and words. It can be used to automate data entry and in keeping track of real objects.
+
 #References
 https://developers.google.com/vision/introduction
