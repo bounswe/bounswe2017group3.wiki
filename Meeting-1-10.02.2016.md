@@ -12,8 +12,8 @@
 BM Student Lounge
 
 ### Attendees
-
-| ------------- |:-------------:| -----:|
+|||
+| ------------- |-------------| -----|
 |Hatice Esra Aydemir |Gökçe Uludoğan |Murat Toygar|
 |Onur Orhan |Mehmet Çalım |Samed Düzçay|
 |Mehmet Hakan Kurtoğlu |Özcan Burak Tomruk |Uğur Can Arıkan|
@@ -30,7 +30,7 @@ BM Student Lounge
 ## Action Points
 
 | Assignment    | Assignee      | Deadline  |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------| -----|
 |Create an issue |Everyone |13.02.16 00.00 am |
 |Contribute to API research page |Everyone |13.02.16 00.00 am|
 |Create personal wiki page |Everyone |13.02.16 00.00 am|
