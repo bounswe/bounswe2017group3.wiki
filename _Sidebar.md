@@ -6,11 +6,11 @@
 - [Uğurcan Arıkan](https://github.com/bounswe/bounswe2017group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
 - [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
 - [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
-- Hatice Esra Aydemir
+- [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 - Murat Toygar
 
 # Meetings
-- Meeting 1
+- [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2016)
 
 # References
 - [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
