@@ -1,0 +1,3 @@
+# Google Cloud Translation API
+
+Cloud Translation API gives a basic programmatic interface for translating a random text into any language supported by this API.  Websites and applications can incorporate with Translation API for dynamic translation of text from the source language to a target language due to highly responsiveness of the API. Additionally, if the source language is unknown, language detection is available. The API is updated constantly to improve translations and introduce new languages.
