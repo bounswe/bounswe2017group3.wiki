@@ -12,7 +12,7 @@
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2016)
 
-# Research
+# Researches
 - [Api Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
 
 # References
