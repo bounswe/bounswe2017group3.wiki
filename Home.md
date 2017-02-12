@@ -10,7 +10,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Mehmet Hakan Kurtoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mehmet-Hakan-Kurto%C4%9Flu)
 - [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
 - [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
-- Murat Toygar
+- [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
 
 # Researches
 - [Api Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research) 
