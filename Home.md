@@ -13,7 +13,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - Murat Toygar
 
 # Meetings
-- Meeting 1
+- [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2016)
 
 # References
 - [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
