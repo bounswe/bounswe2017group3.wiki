@@ -4,7 +4,7 @@ Mobile Vision API by Google provides a framework for detecting specific objects 
 It automatically finds and locates human faces in visual media. A face is reported at a position specified with a size and orientation. It further looks for facial landmarks such as the eyes and mouth, and provides information.
 
 #Barcode API
-
+Automatically detects any barcode or barcodes in real-time. It reads a variety of barcode formats from 1-D EAN and UPC to 2-D QR Codes and Data Matrices. It further parses data read automatically to supported formats.
 #Text API
 #References
 https://developers.google.com/vision/introduction
