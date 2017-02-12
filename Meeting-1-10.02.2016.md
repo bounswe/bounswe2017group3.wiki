@@ -2,12 +2,18 @@
 - A whatsapp group is created to communicate.
 - Group communicator is choosen. (Hatice Esra Aydemir)
 - Github accounts are shared.
+
 ## Meeting Details
+
 ### Date&Time
 10.02.2016 17.00-18.00
+
 ### Location
 BM Student Lounge
+
 ### Attendees
+
+| ------------- |:-------------:| -----:|
 |Hatice Esra Aydemir |Gökçe Uludoğan |Murat Toygar|
 |Onur Orhan |Mehmet Çalım |Samed Düzçay|
 |Mehmet Hakan Kurtoğlu |Özcan Burak Tomruk |Uğur Can Arıkan|
