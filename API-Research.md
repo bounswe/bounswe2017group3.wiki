@@ -5,3 +5,4 @@ API is the abbreviation for *Application Programming Interface*. It allows users
  * [Google Cloud Translation API](https://github.com/bounswe/bounswe2017group3/wiki/Google-Cloud-Translation-API)
  * Microsoft Face API
  * [Google Mobile Vision API](https://github.com/bounswe/bounswe2017group3/wiki/Google-Mobile-Vision-API)
+ * Linkedin API
