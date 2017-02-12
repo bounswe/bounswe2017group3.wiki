@@ -3,7 +3,7 @@ Hi, I am a junior student majoring in Computer Engineering at Bogazici Universit
 
 ##Contacts
 
-* [Mail](burak.tomruk95@gmail.com)
+* [Mail](mailto:burak.tomruk95@gmail.com)
 * [Facebook](https://www.facebook.com/burak.tomruk.77)
 * [GitHub](https://github.com/buraktomruk)
 * [LinkedIn](https://www.linkedin.com/in/burak-tomruk-845848138/)
