@@ -3,7 +3,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 
 # Group Members
 - [Samed Düzçay](https://github.com/bounswe/bounswe2017group3/wiki/Samed-D%C3%BCz%C3%A7ay)
-- Burak Tomruk
+- [Burak Tomruk](https://github.com/bounswe/bounswe2017group3/wiki/Burak-Tomruk)
 - Mehmet Çalım
 - Onur Orhan
 - [Uğurcan Arıkan](https://github.com/bounswe/bounswe2017group3/wiki/U%C4%9Furcan-Ar%C4%B1kan)
