@@ -2,4 +2,4 @@
 
 Playing video games, playing the piano, drawing, interested in the Lord of the Rings, historical movies. Recently have studied Japanese for one year and also used to know French.
 
-![](https://i.stack.imgur.com/eKHPp.jpg)
+![](https://i.ytimg.com/vi/euf4E71K-Lg/maxresdefault.jpg)
