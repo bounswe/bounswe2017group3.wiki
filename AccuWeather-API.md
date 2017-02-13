@@ -1,3 +1,4 @@
+![](https://think.storage.googleapis.com/images/accuweather-measures-holistic-analytics-with-google-analytics-premium_case-studies_lg.jpg)
 You could access weather data based on location by using a simple web interface. You need to contact AccuWeather to receive an API key. There more than hundred language options. Hostname "apidev.accuweather.com" for development, and "api.accuweather.com" for production purposes only. Data is returned in JavaScript Object Notation. For secure communication, Secure Sockets Layer data encryption could also be used. The AccuWeather APIs could be accessed through developer.accuweather.com, with 6 months of free access option.
 
 ## Status Codes
@@ -20,5 +21,3 @@ You could access weather data based on location by using a simple web interface.
 * Imagery (Radar & Satellite images)
 * Translations
 * LocalWeather (Detailed weather data for a particular location)
-
-![](https://think.storage.googleapis.com/images/accuweather-measures-holistic-analytics-with-google-analytics-premium_case-studies_lg.jpg)
