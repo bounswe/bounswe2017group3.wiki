@@ -11,7 +11,6 @@ You could access weather data based on location by using a simple web interface.
 * (404, Not Found, Server has not found a route matching the given URI)
 * (500, Internal Error, Server encountered an unexpected condition which prevented it from fulfilling the request)
 
-[Website](http://apidev.accuweather.com/developers/)
 ## Resources
 * Locations
 * Current Conditions
@@ -24,3 +23,5 @@ You could access weather data based on location by using a simple web interface.
 * Imagery (Radar & Satellite images)
 * Translations
 * LocalWeather (Detailed weather data for a particular location)
+
+## [Source](http://apidev.accuweather.com/developers/)
