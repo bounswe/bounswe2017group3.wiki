@@ -24,4 +24,4 @@ You could access weather data based on location by using a simple web interface.
 * Translations
 * LocalWeather (Detailed weather data for a particular location)
 
-## [Source](http://apidev.accuweather.com/developers/)
+## [AccuWeather Website](http://apidev.accuweather.com/developers/)
