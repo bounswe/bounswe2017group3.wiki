@@ -1,4 +1,4 @@
-## LinkedIn provides 2 API to developers: 
+## LinkedIn provides 2 APIs to developers: 
 ### the Javascript API: 
 
 includes a rich library that enables developers to configure their LinkedIn application.
