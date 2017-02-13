@@ -1,4 +1,5 @@
 ![](http://cdn.thedroidguy.com/wp-content/uploads/2013/09/accuweatherbanner.jpg)
+
 You could access weather data based on location by using a simple web interface. You need to contact AccuWeather to receive an API key. There more than hundred language options. Hostname "apidev.accuweather.com" for development, and "api.accuweather.com" for production purposes only. Data is returned in JavaScript Object Notation. For secure communication, Secure Sockets Layer data encryption could also be used. The AccuWeather APIs could be accessed through developer.accuweather.com, with 6 months of free access option.
 
 ## Status Codes
