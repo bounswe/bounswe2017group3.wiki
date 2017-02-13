@@ -13,7 +13,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
 
 # Researches
-- [Api Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research) 
+- [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research) 
 
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2016)
