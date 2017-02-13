@@ -3,4 +3,4 @@
 Playing video games, playing the piano, drawing, interested in the Lord of the Rings, historical movies. Recently have studied Japanese for one year and also used to know French.
 
 
-![](http://vignette1.wikia.nocookie.net/totalwar/images/6/6c/Date_Mon.png/revision/latest?cb=20110327171036)
+http://www.imgbase.info/images/safe-wallpapers/tv_movies/the_lord_of_the_rings/16773_the_lord_of_the_rings.jpg
