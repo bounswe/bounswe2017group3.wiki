@@ -7,3 +7,4 @@ API is the abbreviation for *Application Programming Interface*. It allows users
 - [Google Mobile Vision API](https://github.com/bounswe/bounswe2017group3/wiki/Google-Mobile-Vision-API)
 - [Linkedin API](https://github.com/bounswe/bounswe2017group3/wiki/LinkedIn-API)
 - [Docker Remote API](https://github.com/bounswe/bounswe2017group3/wiki/Docker-Remote-API)
+- Microsoft Computer Vision API
