@@ -1,10 +1,8 @@
-# Docker Remote API
-
-## Introduction
+# Introduction
 
 Docker has a REST API for controlling the resources such as containers and images remotely. It has an endpoint for literally everything so that you can do anything possible using this API.
 
-## Errors
+# Errors
 
 Whenever something wrong happens, the Remote API returns a JSON object with the error message, and the HTTP status code indicates the type of the error.
 
@@ -16,7 +14,7 @@ For example: If you send a request to an endpoint that doesn’t exist; HTTP sta
 }
 ```
 
-## Endpoints
+# Endpoints
 
 This is what we actually care about. Endpoints are where we’ll make the requests and get the information we want in return.
  
@@ -26,9 +24,9 @@ Let me list you down some of the endpoints with example requests. You can make t
 - There is an endpoint `/a/b`.
 - It accepts a `GET` request.
 
-### Containers Endpoint
+## Containers Endpoint
 
-#### List containers
+### List containers
 
 ```
 GET /containers/json
@@ -111,7 +109,7 @@ As you can see, there is a `?all=1&before=8dfafdbc3a40&size=1 ` part in the endp
 - **400** - bad parameter
 - **500** - server error
 
-#### Create a container
+### Create a container
 
 ```
 POST /containers/create
@@ -271,7 +269,7 @@ And this endpoint accepts 1 query parameter:
 - **409** – conflict
 - **500** – server error 
 
-#### Update a container
+### Update a container
 
 ```
 POST /containers/(id or name)/update
@@ -318,7 +316,7 @@ This endpoint accepts the same JSON parameters as the create endpoint. So I’ll
 - **404** – no such container
 - **500** – server error
 
-#### Remove a container
+### Remove a container
 
 ```
 DELETE /containers/(id or name)
@@ -347,9 +345,15 @@ HTTP/1.1 204 No Content
 
 ---
 
-Those were the endpoints for 4 basic operations: Creating, updating, listing and removing.
+Those were the endpoints for 4 basic operations, called *CRUD* (Create, Read, Update, Delete), for containers. 
 
 As you might have noticed, success codes differ for these 4 operations.
 - **200** - success code for listing (`GET` request)
 - **201** - success code for creating (`POST` request)
 - **204** - success code for removing (`DELETE` request)
+
+These are the common success code for these kinds of HTTP requests.
+
+# References
+
+- https://docs.docker.com/engine/reference/api/docker_remote_api_v1.24/
