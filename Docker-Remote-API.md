@@ -1,5 +1,11 @@
 # Introduction
 
+![docker logo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png)
+
+Docker is an open-source project that automates the deployment of applications inside software containers.
+
+Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in. Docker takes all the hassle from deployment and makes it as easy as a single click.
+
 Docker has a REST API for controlling the resources such as containers and images remotely. It has an endpoint for literally everything so that you can do anything possible using this API.
 
 # Errors
@@ -357,3 +363,4 @@ These are the common success code for these kinds of HTTP requests.
 # References
 
 - https://docs.docker.com/engine/reference/api/docker_remote_api_v1.24/
+- https://en.wikipedia.org/wiki/Docker_(software)
