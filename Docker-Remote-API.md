@@ -2,9 +2,7 @@
 
 ![docker logo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png)
 
-Docker is an open-source project that automates the deployment of applications inside software containers.
-
-Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in. Docker takes all the hassle from deployment and makes it as easy as a single click.
+Docker is an open-source project that automates the deployment of applications inside software containers. It takes all the hassle from deployment and makes it as easy as a single click.
 
 Docker has a REST API for controlling the resources such as containers and images remotely. It has an endpoint for literally everything so that you can do anything possible using this API.
 
@@ -22,7 +20,7 @@ For example: If you send a request to an endpoint that doesn’t exist; HTTP sta
 
 # Endpoints
 
-This is what we actually care about. Endpoints are where we’ll make the requests and get the information we want in return.
+This is what we actually care about. [Endpoints](http://stackoverflow.com/questions/9807382/what-is-a-web-service-endpoint) are where we’ll make the requests and get the information we want in return.
  
 Since this is a common REST API, we’ll make basic HTTP requests such as `GET`, `POST`, `UPDATE`, `DELETE` (and maybe some others), and the API will response back with a JSON in its body.
 
@@ -31,6 +29,10 @@ Let me list you down some of the endpoints with example requests. You can make t
 - It accepts a `GET` request.
 
 ## Containers Endpoint
+
+![docker container](https://denibertovic.com/talks/supercharge-development-env-using-docker/img/run_anywhere.jpg)
+
+Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in.
 
 ### List containers
 
