@@ -6,7 +6,7 @@
 ## Meeting Details
 
 ### Date & Time
-10.02.2016 17.00-18.00
+10.02.2017 17.00-18.00
 
 ### Location
 BM Student Lounge
