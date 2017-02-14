@@ -34,9 +34,9 @@ BM Student Lounge
 
 | Assignment    | Assignee      | Deadline  |
 | ------------- |-------------| -----|
-|Create an issue |Everyone |13.02.16 00.05 am |
-|Contribute to API research page |Everyone |13.02.16 00.05 am|
-|Create personal wiki page |Everyone |13.02.16 00.05 am|
-|Create a Slack channel |Samed Düzçay |13.02.16 00.05 am|
-|Publish meeting notes |Hatice Esra Aydemir |13.02.16 00.05 am|
+|Create an issue |Everyone |13.02.17 00.05 am |
+|Contribute to API research page |Everyone |13.02.17 00.05 am|
+|Create personal wiki page |Everyone |13.02.17 00.05 am|
+|Create a Slack channel |Samed Düzçay |13.02.17 00.05 am|
+|Publish meeting notes |Hatice Esra Aydemir |13.02.17 00.05 am|
 
