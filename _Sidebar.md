@@ -10,7 +10,7 @@
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
 
 # Meetings
-- [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2016)
+- [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
