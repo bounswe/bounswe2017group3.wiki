@@ -12,6 +12,12 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
 
+#Project
+- [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
+
+#Planning
+- [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
+
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research) 
 
