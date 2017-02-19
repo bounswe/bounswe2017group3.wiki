@@ -1,7 +1,7 @@
 | Meeting Type | Subject      | Audience     | Place        | Frequency    |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Project | Talking about meeting time & place | Team Members | Whatsapp | At any time |
-| Project | Issue Processing | Team Members | Github | When needed | 
+| Project | Issue Processing | Team Members | GitHub | When needed | 
 | Project | Talking about project tasks | Team Members | Slack | When needed |  
 | Project | Talking about project details | Team Members | BM Lounge | Friday 5 pm |
 | Customer | Talking with customers | Team Members + Customer | Piazza | When needed |       
@@ -12,7 +12,7 @@ Communicator: Esra Aydemir
 
 - **Whatsapp**:    Cmpe352-451 3.Grup
 
-- **Github**:    https://github.com/bounswe/bounswe2017group3
+- **GitHub**:    https://github.com/bounswe/bounswe2017group3
 
 - **Slack**:    cmpe352group3​.slack​.com 
 
