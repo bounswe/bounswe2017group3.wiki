@@ -8,6 +8,13 @@
 - [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
 - [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
+- Mert Kalaylıoğlu
+
+# Project
+- [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
+
+# Planning
+- [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
 
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
