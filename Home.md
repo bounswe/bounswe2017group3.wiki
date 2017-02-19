@@ -11,7 +11,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group3/wiki/Gökçe-Uludoğan)
 - [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
-- Mert Kalaylıoğlu
+- [Mert Kalaylıoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mert-Kalayl%C4%B1o%C4%9Flu)
 
 #Project
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
