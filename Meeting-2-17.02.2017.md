@@ -33,7 +33,7 @@ BM Student Lounge
 |Contribute to requirements research |Everyone |21.02.17 10.05 am|
 |Create issue system page |Murat |21.02.17 10.05 am|
 |Create pull request page |Samed |21.02.17 10.05 am|
-|Create communication plan page |Samed |21.02.17 10.05 am|
+|Create communication plan page |Gökçe |21.02.17 10.05 am|
 |Add & edit functional requirements |Gökçe Mehmet Burak Murat Samed Mert Esra|21.02.17 10.05 am|
 |Add & edit non-functional requirements |Hakan Onur Uğur|21.02.17 10.05 am|
 
