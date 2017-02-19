@@ -6,14 +6,14 @@
 | Project | Talking about project details | Team Members | BM Lounge | Friday 5 pm |
 | Customer | Talking with customers | Team Members + Customer | Piazza | When needed |       
 
-Communicator: Esra Aydemir
+Communicator: [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 
 ### Glossary
 
-- **Whatsapp**:    Cmpe352-451 3.Grup
+- **Whatsapp**: Cmpe352-451 3.Grup
 
-- **GitHub**:    https://github.com/bounswe/bounswe2017group3
+- **GitHub**: https://github.com/bounswe/bounswe2017group3
 
-- **Slack**:    cmpe352group3​.slack​.com 
+- **Slack**: cmpe352group3​.slack​.com 
 
-- **Piazza**:    https://piazza.com/class/iy2vi1es6ta4jc
+- **Piazza**: https://piazza.com/class/iy2vi1es6ta4jc
