@@ -22,7 +22,5 @@
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
-- [Issue System in Github](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
-
-# References
 - [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
+- [Issue System in Github](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
