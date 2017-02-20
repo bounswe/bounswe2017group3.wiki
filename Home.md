@@ -21,6 +21,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research) 
+- [Issue System in Github](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
 
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
