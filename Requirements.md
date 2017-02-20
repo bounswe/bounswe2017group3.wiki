@@ -45,6 +45,10 @@
     - **1.1.4.5** Users should be able to join interest-specific groups.
     - **1.1.4.6** Users should be able to follow other users (with their permission).
   - **1.1.5 Tagging**
+    - **1.1.5.1** User shall be able to tag their contents.
+    - **1.1.5.2** User shall be able to search content by using tags.
+      - **1.1.5.2.1** User shall be able to use an already existing tag or can create a new tag.
+      - **1.1.5.2.2** User shall be able to add a tag to an existing content if it is permitted. 
 - **1.2 System Requirements**
   - **1.2.1 User Interface**
   - **1.2.2 Search**
