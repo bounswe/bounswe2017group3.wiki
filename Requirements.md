@@ -19,9 +19,9 @@
 1. Security
 2. Performance
 3. Reliability
-** The content should be stored somewhere safe for access
+    The content should be stored somewhere safe for access
 4. Availability
-** Web and mobile reachability for the members of a community
-** The content is available for members and the privacy options can be set
+   Web and mobile reachability for the members of a community
+    The content is available for members and the privacy options can be set
 5. Maintainability
 6. Database
