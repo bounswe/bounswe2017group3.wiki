@@ -2,7 +2,7 @@
 
 1. User Requirements
   1. Sign up
-    1. User shall sign up by providing a unique user name, email address and password to the system.
+    1. User shall sign up by providing a unique username, email address and password to the system.
       1. User should verify their e-mail confirmation sent by the system.
       2. Password shall be at least 8 characters.
   2. Login 
@@ -14,7 +14,9 @@
   1. User Interface
   2. Search 
   3. Content
-  4. Recommendation 
+  4. Recommendation
+    1. The system should recommend related content and persons of interest.
+    2. The system shall retain the history so that previously active members can be located and their information can be used.
 3. Tag Mapping Requirements
   1. The system shall be able to allow the user to add semantic tags for community items.
   2. The system shall be able to make searches and recommendations by finding semantically-related tags.
