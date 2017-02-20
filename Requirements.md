@@ -12,6 +12,12 @@
   3. Content
   4. Recommendation 
 3. Tag Mapping Requirements
+  1. The system shall be able to allow the user to add semantic tags for community items.
+  2. The system shall be able to make searches and recommendations by finding semantically-related tags.
+  3. The system shall be able to display the most popular tags of the day, of the week and of the year.
+  4. The system shall be able to show the community items with similar tags in a special page when a tag clicking occurs. When the user clicks the tag of a group, the system shall list all groups which have similar tags. When the user clicks the tag of a content, the system shall list all contents which have similar tags.
+  5. The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
+  6. The system shall be able to store the tags of the community items.
 4. Admin Requirements
 
 # Non-functional Requirements
