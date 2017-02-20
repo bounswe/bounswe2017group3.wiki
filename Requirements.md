@@ -34,13 +34,13 @@
     - **1.1.2.1** User shall enter their username and password to login to the system.
   - **1.1.3 Profile**
   - **1.1.4 Contribution**
-    - **1.1.4.1 Users should be able to create items of interest.
-    - **1.1.4.2 Users should be able to create interest-specific groups and content.
-      - **1.1.4.2.1 Content creators will be able to set privacy options. 
-    - **1.1.4.3 Users should be able to subscribe items of interest.
-    - **1.1.4.4 Users should be able to interact about items of interest.
-    - **1.1.4.5 Users should be able to join interest-specific groups.
-    - **1.1.4.6 Users should be able to follow other users (with their permission).
+    - **1.1.4.1** Users should be able to create items of interest.
+    - **1.1.4.2** Users should be able to create interest-specific groups and content.
+      - **1.1.4.2.1** Content creators will be able to set privacy options. 
+    - **1.1.4.3** Users should be able to subscribe items of interest.
+    - **1.1.4.4** Users should be able to interact about items of interest.
+    - **1.1.4.5** Users should be able to join interest-specific groups.
+    - **1.1.4.6** Users should be able to follow other users (with their permission).
   - **1.1.5 Tagging**
 - **1.2 System Requirements**
   - **1.2.1 User Interface**
