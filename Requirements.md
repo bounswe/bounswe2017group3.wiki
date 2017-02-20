@@ -33,6 +33,9 @@
   - **1.1.2 Login**
     - **1.1.2.1** User shall enter their username and password to login to the system.
   - **1.1.3 Profile**
+    - **1.1.3.1** User shall have a profile that includes user's information, interests etc.
+    - **1.1.3.2** User should be able to edit their profiles.
+    - **1.1.3.3** User should describe what information is visible to others.
   - **1.1.4 Contribution**
     - **1.1.4.1** Users should be able to create items of interest.
     - **1.1.4.2** Users should be able to create interest-specific groups and content.
