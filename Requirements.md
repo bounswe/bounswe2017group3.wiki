@@ -34,4 +34,7 @@
   1. Web and mobile reachability for the members of a community
   2. The content is available for members and the privacy options can be set
 5. Maintainability
+  1. The system shall have base code of complexity lower than N^3.
 6. Database
+  1. The database system shall have administators.
+  2. Database tables should be consistent and simple.
