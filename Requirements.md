@@ -49,6 +49,7 @@
     - **1.1.5.2** User shall be able to search content by using tags.
       - **1.1.5.2.1** User shall be able to use an already existing tag or can create a new tag.
       - **1.1.5.2.2** User shall be able to add a tag to an existing content if it is permitted. 
+    - **1.1.5.3** Users shall be able to provide semantic tags for community items.
 - **1.2 System Requirements**
   - **1.2.1 User Interface**
   - **1.2.2 Search**
