@@ -49,9 +49,12 @@
     - **1.1.5.2** User shall be able to search content by using tags.
       - **1.1.5.2.1** User shall be able to use an already existing tag or can create a new tag.
       - **1.1.5.2.2** User shall be able to add a tag to an existing content if it is permitted. 
-    - **1.1.5.3** Users shall be able to provide semantic tags for community items.
+    - **1.1.5.3** User shall be able to provide semantic tags for community items.
 - **1.2 System Requirements**
   - **1.2.1 User Interface**
+    - **1.2.1.1** The system shall be able to use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
+    - **1.2.1.2** The system shall be able to use random colours for tags to express the contents.
+    - **1.2.1.3** The system shall be able to have a diagram that shows the most popular topics in the interest-specific groups.
   - **1.2.2 Search**
   - **1.2.3 Content**
   - **1.2.4 Recommendation**
