@@ -56,6 +56,7 @@
 
 ## 2. Non-functional Requirements
 - **2.1 Security**
+  - **2.1.1** The system shall guarantee the safety of all user credentials.
 - **2.2 Performance**
 - **2.3 Reliability**
   - **2.3.1** The content should be stored somewhere safe for access
