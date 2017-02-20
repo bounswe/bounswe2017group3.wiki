@@ -2,7 +2,11 @@
 
 1. User Requirements
   1. Sign up
+    1. User shall sign up by providing a unique user name, email address and password to the system.
+      1. User should verify their e-mail confirmation sent by the system.
+      2. Password shall be at least 8 characters.
   2. Login 
+    1. User shall enter their username and password to login to the system.
   3. Profile
   4. Contribution
   5. Tagging 
