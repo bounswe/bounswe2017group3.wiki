@@ -4,8 +4,10 @@
 | Project | Issue Processing | Team Members | GitHub | When needed | 
 | Project | Talking about project tasks | Team Members | Slack | When needed |  
 | Project | Talking about project details | Team Members | BM Lounge | Friday 5 pm |
-| Customer | Talking with customers | Team Members + Customer | Piazza | When needed |       
+| Customer | Asking about project | Team Members + Customer | Piazza | When needed |
+| Customer | Talking about project details | Team Members + Customer | BM Building | When needed |        
 
+Customer: Özlem Şimşek
 Communicator: [Hatice Esra Aydemir](https://github.com/bounswe/bounswe2017group3/wiki/Hatice-Esra-Aydemir)
 
 ### Glossary
