@@ -51,6 +51,8 @@
   - **1.3.5.** The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
   - **1.3.6.** The system shall be able to store the tags of the community items.
 - **1.4. Admin Requirements**
+  - **1.4.1.** Admin shall be able to warn ill behaving users.
+  - **1.4.2.** Admin shall be able to remove ill behaving users(if ill behaviour persists).
 
 ## 2. Non-functional Requirements
 - **2.1 Security**
