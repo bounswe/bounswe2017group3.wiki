@@ -55,8 +55,8 @@
     - **1.2.1.1** The system shall be able to use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
     - **1.2.1.2** The system shall be able to use random colours for tags to express the contents.
     - **1.2.1.3** The system shall be able to have a diagram that shows the most popular topics in the interest-specific groups.
-  - **1.2.2 Search**
-  - **1.2.3 Content**
+  - **1.2.2 Search** Members should be able to search tags, other members, groups and events.
+  - **1.2.3 Content** Users should be able to freely create content. Members should be able to mark the content as disturbing and inappropriate and if it is, admins should be able to delete inappropriate content.
   - **1.2.4 Recommendation**
     - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
       - **1.2.4.1.1** These recommendations should be based on the tags.
