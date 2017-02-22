@@ -50,6 +50,9 @@
       - **1.1.5.1.2** User shall be able to add a tag to an existing content if it is permitted. 
     - **1.1.5.2** User shall be able to search content by using tags.
     - **1.1.5.3** User shall be able to provide semantic tags for community items.
+  - **1.1.6 Ill Behavior**
+    - **1.1.6.1** Moderator users shall be able to warn ill-behaving users.
+    - **1.1.6.2** Moderator users shall be able to remove ill-behaving users (if the ill behavior persists).
 
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
@@ -72,10 +75,6 @@
     - **1.2.5.4** The system should be able to show the community items with similar tags in a special page when a tag clicking occurs. When the user clicks the tag of a group, the system shall list all groups which have similar tags. When the user clicks the tag of content, the system shall list all contents which have similar tags.
     - **1.2.5.5** The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
     - **1.2.5.6** The system shall be able to store the tags of the community items.
-
-  - **1.2.6 Admin Requirements**
-    - **1.2.6.1** Admin shall be able to warn ill-behaving users.
-    - **1.2.6.2** Admin shall be able to remove ill-behaving users(if the ill behavior persists).
 
 ## 2. Non-functional Requirements
 
