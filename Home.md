@@ -22,7 +22,8 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
 - [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
-- [Issue System in Github](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
+- [Issue System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
+- [Pull Request System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Pull-Request-System-in-GitHub)
 
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
