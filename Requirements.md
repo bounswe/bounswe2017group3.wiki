@@ -65,17 +65,17 @@
       - **1.2.4.1.1** These recommendations should be based on the tags.
     - **1.2.4.2** The system shall retain the history so that previously active members can be located and their information can be used to recommend content to the currently active users.
 
-### 1.3 Tag Mapping Requirements
-  - **1.3.1.** The system shall be able to allow the user to add semantic tags for community items.
-  - **1.3.2.** The system shall be able to make searches and recommendations by finding semantically-related tags.
-  - **1.3.3.** The system should be able to display the most popular tags of the day, of the week, and of the year.
-  - **1.3.4.** The system should be able to show the community items with similar tags in a special page when a tag clicking occurs. When the user clicks the tag of a group, the system shall list all groups which have similar tags. When the user clicks the tag of content, the system shall list all contents which have similar tags.
-  - **1.3.5.** The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
-  - **1.3.6.** The system shall be able to store the tags of the community items.
+  - **1.2.5 Tag Mapping Requirements**
+    - **1.2.5.1** The system shall be able to allow the user to add semantic tags for community items.
+    - **1.2.5.2** The system shall be able to make searches and recommendations by finding semantically-related tags.
+    - **1.2.5.3** The system should be able to display the most popular tags of the day, of the week, and of the year.
+    - **1.2.5.4** The system should be able to show the community items with similar tags in a special page when a tag clicking occurs. When the user clicks the tag of a group, the system shall list all groups which have similar tags. When the user clicks the tag of content, the system shall list all contents which have similar tags.
+    - **1.2.5.5** The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
+    - **1.2.5.6** The system shall be able to store the tags of the community items.
 
-### 1.4. Admin Requirements
-  - **1.4.1.** Admin shall be able to warn ill-behaving users.
-  - **1.4.2.** Admin shall be able to remove ill-behaving users(if the ill behavior persists).
+  - **1.2.6 Admin Requirements**
+    - **1.2.6.1** Admin shall be able to warn ill-behaving users.
+    - **1.2.6.2** Admin shall be able to remove ill-behaving users(if the ill behavior persists).
 
 ## 2. Non-functional Requirements
 
