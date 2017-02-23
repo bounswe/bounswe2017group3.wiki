@@ -49,7 +49,6 @@
       - **1.1.5.1.1** User shall be able to use an already existing tag or can create a new tag.
       - **1.1.5.1.2** User shall be able to add a tag to an existing content if it is permitted. 
     - **1.1.5.2** User shall be able to search content by using tags.
-    - **1.1.5.3** User shall be able to provide semantic tags for community items.
   - **1.1.6 Ill Behavior**
     - **1.1.6.1** Moderator users shall be able to warn ill-behaving users.
     - **1.1.6.2** Moderator users shall be able to remove ill-behaving users (if the ill behavior persists).
