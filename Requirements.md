@@ -1,13 +1,13 @@
+<!--
 # Summary
 
-<!-- 
     We should fill here with our project summary. 
     Ex.: This project is about creating a network for interest-based communities etc.
 -->
 
+<!--
 # Background
 
-<!--
     Background of our project will come here.
     Ex.: Answers of "What is the aim of this project?", "What is the scope of this project?" etc.
 -->
@@ -22,7 +22,7 @@
 
 **User:** A person who has an account on the community.
 
-**Admin:** A person who is responsible for sustainability of the system.
+**Admin:** A person who is responsible for the sustainability of the system.
 
 **Moderator:** A person who is responsible for the moderation of a group.
 
@@ -54,41 +54,41 @@
 
 ## 1. Functional Requirements
 
-### 1.1 General User Requirements
+### 1.1 User Requirements
 
-### 1.1.1 User Requirements
+#### 1.1.1 General User Requirements
   - **1.1.1.1 Sign up**
-    - **1.1.1.1.1** User shall sign up by providing a unique username, email address and password to the system.
-      - **1.1.1.1.1.1** User should verify their e-mail confirmation sent by the system.
+    - **1.1.1.1.1** Users shall sign up by providing a unique username, email address and password to the system.
+      - **1.1.1.1.1.1** Users shall verify their e-mail by following the steps in the confirmation e-mail sent by the system.
       - **1.1.1.1.1.2** Password shall be at least 8 characters.
   - **1.1.1.2 Login**
-    - **1.1.2.1.1** User shall enter their username and password to login to the system.
+    - **1.1.2.1.1** Users shall enter their username and password to login to the system.
   - **1.1.1.3 Profile**
-    - **1.1.1.3.1** User shall have a profile that includes user's information, interests etc.
-    - **1.1.1.3.2** User should be able to edit their profiles.
-    - **1.1.1.3.3** User should describe what information is visible to others.
+    - **1.1.1.3.1** Users shall have a profile that includes their information, interests etc.
+    - **1.1.1.3.2** Users should be able to edit their profiles.
+    - **1.1.1.3.3** Users should describe what information is visible to others.
   - **1.1.1.4 Contribution**
-    - **1.1.1.4.1** Users should be able to create items. Such as videos, pictures, events, documents etc.
-      - **1.1.1.4.1.1** Creators of items will be able to set privacy options. 
+    - **1.1.1.4.1** Users should be able to create items such as videos, pictures, events, documents etc.
+      - **1.1.1.4.1.1** Creators of items should be able to set privacy options. 
     - **1.1.1.4.2** Users should be able to create interest-specific groups.
-      - **1.1.1.4.2.1** Creators of groups will be able to set privacy options.
+      - **1.1.1.4.2.1** Creators of groups should be able to set privacy options.
     - **1.1.1.4.3** Users should be able to subscribe items.
     - **1.1.1.4.4** Users should be able to comment about items.
     - **1.1.1.4.5** Users should be able to join interest-specific groups. <!-- add privacy-->
     - **1.1.1.4.6** Users should be able to follow other users with their permission.
   - **1.1.1.5 Tagging**
-    - **1.1.1.5.1** User shall be able to tag their items.
-      - **1.1.1.5.1.1** User shall be able to use an already existing tag or can create a new tag.
-      - **1.1.1.5.1.2** User shall be able to add a tag to an existing item if it is permitted. 
-    - **1.1.1.5.2** User shall be able to search content by using tags.
+    - **1.1.1.5.1** Users shall be able to tag their items.
+      - **1.1.1.5.1.1** Users shall be able to use an already existing tag or can create a new tag.
+      - **1.1.1.5.1.2** Users shall be able to add a tag to an existing item if it is permitted. 
+    - **1.1.1.5.2** Users shall be able to search content by using tags.
   - **1.1.1.6 Ill Behavior**
-    - **1.1.6.1** Users shall be able to report ill behaving users.
+    - **1.1.6.1** Users shall be able to report ill-behaving users.
 
-### 1.1.2 Guest Requirements
+#### 1.1.2 Guest Requirements
   - **1.1.2.1** Guests users shall be able to view public items and groups.
   - **1.1.2.2** Guests users shall be able to search public items and groups.
 
-### 1.1.3 Moderator Requirements
+#### 1.1.3 Moderator Requirements
   - **1.1.3.1** Moderators shall be able to warn ill-behaving users.
   - **1.1.3.2** Moderators shall be able to remove ill-behaving users (if the ill behavior persists).
   - **1.1.3.3** Creator of a group shall be the moderator of that group.
@@ -99,9 +99,10 @@
     - **1.2.1.2** The system shall be able to use random colors for tags to express the contents.
     - **1.2.1.3** The system shall be able to have a diagram that shows the most popular topics in the interest-specific groups.
   - **1.2.2 Search** 
-    - **1.2.2.1** User should be able to search tags, other users, groups and events.
+    - **1.2.2.1** Users should be able to search tags, other users, groups, and events.
   - **1.2.3 Content**
-    - **1.2.3.1** User should be able to freely create item. User should be able to mark the item as disturbing and inappropriate and if it is, admins should be able to delete inappropriate content.
+    - **1.2.3.1** Users shall be able to freely create an item.
+    - **1.2.3.2** Users shall be able to mark the item as disturbing and inappropriate, and if it is, admins shall be able to delete the inappropriate content.
   - **1.2.4 Recommendation**
     - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
       - **1.2.4.1.1** These recommendations should be based on the tags.
@@ -117,31 +118,29 @@
 
 ## 2. Non-functional Requirements
 
-### 2.1 Security
-  - **2.1.1** The system shall encrypt any sensitive data before storing. <!-- review: add the specific encryption method -->
-  - **2.1.2** The system should backup all data on the first day of every month, and store the backups in a different place.
-  - **2.1.3** The system shall block excessive amount of access requests made in a short amount of time.
+### 2.1 Security and Reliability
+  - **2.1.2** The system shall encrypt any sensitive data before storing. <!-- review: add the specific encryption method -->
+  - **2.1.3** The system should backup all data on the first day of every month, and store the backups in a different place.
+  - **2.1.4** The system shall block an excessive amount of access requests made in a short amount of time.
 
 ### 2.2 Performance
   - **2.2.1** The system should be able to handle at most 1000 active users at any time without crashing.
 
-### 2.3 Reliability
-  - **2.3.1** All data should be stored in database.
+### 2.3 Availability
+  - **2.3.1** The system shall be provided and be accessible in web and android platforms.
+  - **2.3.2** The system should be available and work properly in all web browsers.
+  - **2.3.3** The system should be accessible at all times except the maintenance periods.
+  - **2.3.4** If the system crashes down, it should be reachable back again in 48 hours.
+  - **2.3.5** The system language should be English.
 
-### 2.4 Availability
-  - **2.4.1** The system shall be accessible as a web and android application.
-  - **2.4.2** The system should be available on all web browsers.
-  - **2.4.3** The system should be accessible at all times except the maintenance periods.
-  - **2.4.4** If the system crashes down it should be reachable in 48 hours.
-  - **2.4.5** Application language should be English.
+### 2.4 Database
+  - **2.4.1** The system shall store all the data in a database.
+  - **2.4.2** The database system shall have administrators.
+  - **2.4.3** Database tables should be consistent and simple.
 
-### 2.5 Database
-  - **2.5.1** The database system shall have administrators.
-  - **2.5.2** Database tables should be consistent and simple.
-
-### 2.6 Annotations
-  - **2.6.1** The W3C Web Annotation Data Model shall be used to annotate items.
-  - **2.6.2** The annotations should be stored and retrieved in accordance with the the Web Annotation Protocol.
-  - **2.6.3** The annotations should be tested to assure validity.
-  - **2.6.4** A web browser plugin (Firefox) that enables users to create and visualize annotations for items should be provided.
+### 2.5 Annotations
+  - **2.5.1** The W3C Web Annotation Data Model shall be used to annotate items.
+  - **2.5.2** The annotations should be stored and retrieved in accordance with the Web Annotation Protocol.
+  - **2.5.3** The annotations should be tested to assure validity.
+  - **2.5.4** A web browser plugin - specifically, a Firefox plugin - that enables users to create and visualize annotations for items should be provided.
 
