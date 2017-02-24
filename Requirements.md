@@ -95,8 +95,8 @@
 
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
-    - **1.2.1.1** The system shall use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
-    - **1.2.1.2** The system shall use random colors for tags to express the contents.
+    - **1.2.1.1** The system should use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
+    - **1.2.1.2** The system should use random colors for tags to express the contents.
     - **1.2.1.3** The system shall have a diagram that shows the most popular topics in the interest-specific groups.
   - **1.2.2 Search** 
     - **1.2.2.1** Users should be able to search tags, other users, groups, and events.
