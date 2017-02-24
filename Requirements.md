@@ -13,6 +13,24 @@
 -->
 
 # Glossary
+Community: A number of people who share some goals, yet they have individual interests, talents, characteristics.
+System: The whole of web and android platform on which the community interacts.
+Guest: A person who is not a member of the community but a visitor.
+User: A person who has an account on the community.
+Admin: A person who is responsible from sustainability of the system.
+Moderator: A person who is responsible for the moderation of a group.
+Group: A number of people who shares the same interest.
+Group member: A person who is a member of a group.
+Event: Something that occurs in a certain place and in a specific time interval.
+Username: A unique sequence of characters used to identify a user and allow access to the system.
+Password: A secret sequence of characters used by users to prove their right to enter the system.
+Database: An organized collection of data.
+Interface: The visual part of the system.
+Profile: A number of specific information about a user.
+Tag: A descriptive word or phrase applied to an item.
+Item: Any content shared by a user. <!-- review-->
+Annotation: Explanatory content.
+Creator: A person who creates an item or a group.
 
 <!-- 
     We should add here the descriptions of the keywords we use.
@@ -37,21 +55,28 @@
     - **1.1.3.2** User should be able to edit their profiles.
     - **1.1.3.3** User should describe what information is visible to others.
   - **1.1.4 Contribution**
-    - **1.1.4.1** Users should be able to create items of interest.
-    - **1.1.4.2** Users should be able to create interest-specific groups and content.
-      - **1.1.4.2.1** Content creators will be able to set privacy options. 
-    - **1.1.4.3** Users should be able to subscribe items of interest.
-    - **1.1.4.4** Users should be able to interact about items of interest.
-    - **1.1.4.5** Users should be able to join interest-specific groups.
-    - **1.1.4.6** Users should be able to follow other users (with their permission).
+    - **1.1.4.1** Users should be able to create items. Such as videos, pictures, events, documents etc.
+      - **1.1.4.1.1** Creators of items will be able to set privacy options. 
+    - **1.1.4.2** Users should be able to create interest-specific groups.
+      - **1.1.4.2.1** Creators of groups will be able to set privacy options.
+    - **1.1.4.3** Users should be able to subscribe items.
+    - **1.1.4.4** Users should be able to comment about items.
+    - **1.1.4.5** Users should be able to join interest-specific groups. <!-- add privacy-->
+    - **1.1.4.6** Users should be able to follow other users with their permission.
   - **1.1.5 Tagging**
-    - **1.1.5.1** User shall be able to tag their contents.
+    - **1.1.5.1** User shall be able to tag their items.
       - **1.1.5.1.1** User shall be able to use an already existing tag or can create a new tag.
-      - **1.1.5.1.2** User shall be able to add a tag to an existing content if it is permitted. 
+      - **1.1.5.1.2** User shall be able to add a tag to an existing item if it is permitted. 
     - **1.1.5.2** User shall be able to search content by using tags.
   - **1.1.6 Ill Behavior**
-    - **1.1.6.1** Moderator users shall be able to warn ill-behaving users.
-    - **1.1.6.2** Moderator users shall be able to remove ill-behaving users (if the ill behavior persists).
+    -**1.1.6.1** Users shall be able to report ill behaving users.
+### 1.2 Guest Requirements
+    - **1.2.1** Guests users shall be able to view public items and groups.
+    - **1.2.2** Guests users shall be able to search public items and groups.
+### 1.3 Moderator Requirements
+    - **1.3.1** Moderators shall be able to warn ill-behaving users.
+    - **1.3.2** Moderators shall be able to remove ill-behaving users (if the ill behavior persists).
+    - **1.3.3** Creator of a group shall be the moderator of that group.
 
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
