@@ -81,16 +81,16 @@ Creator: A person who creates an item or a group.
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
     - **1.2.1.1** The system shall be able to use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
-    - **1.2.1.2** The system shall be able to use random colours for tags to express the contents.
+    - **1.2.1.2** The system shall be able to use random colors for tags to express the contents.
     - **1.2.1.3** The system shall be able to have a diagram that shows the most popular topics in the interest-specific groups.
   - **1.2.2 Search** 
-    - **1.2.2.1** Members should be able to search tags, other members, groups and events.
+    - **1.2.2.1** User should be able to search tags, other users, groups and events.
   - **1.2.3 Content**
-    - **1.2.3.1** Users should be able to freely create content. Members should be able to mark the content as disturbing and inappropriate and if it is, admins should be able to delete inappropriate content.
+    - **1.2.3.1** User should be able to freely create item. User should be able to mark the item as disturbing and inappropriate and if it is, admins should be able to delete inappropriate content.
   - **1.2.4 Recommendation**
     - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
       - **1.2.4.1.1** These recommendations should be based on the tags.
-    - **1.2.4.2** The system shall retain the history so that previously active members can be located and their information can be used to recommend content to the currently active users.
+    - **1.2.4.2** The system shall retain the history so that previously active users can be located and their information can be used to recommend content to the currently active users.
 
   - **1.2.5 Tag Mapping Requirements**
     - **1.2.5.1** The system shall be able to allow the user to add semantic tags for community items.
@@ -103,16 +103,21 @@ Creator: A person who creates an item or a group.
 ## 2. Non-functional Requirements
 
 ### 2.1 Security
-  - **2.1.1** The system shall guarantee the safety of all user credentials.
+  - **2.1.1** The system shall encrypt any sensitive data before storing. <!-- review: add the specific encryption method -->
+  - **2.1.2** The system should backup all data on the first day of every month, and store the backups in a different place.
+  - **2.1.3** The system shall block excessive amount of access requests made in a short amount of time.
 
 ### 2.2 Performance
+  - **2.2.1** The system should be able to handle at most 1000 active users at any time without crashing.
 
 ### 2.3 Reliability
-  - **2.3.1** The content should be stored somewhere safe for access
+  - **2.3.1** All data should be stored in database.
 
 ### 2.4 Availability
-  - **2.4.1** Web and mobile reachability for the members of a community
-  - **2.4.2** The content is available for members, and the privacy options can be set
+  - **2.4.1** The system shall be accessible as a web and android application.
+  - **2.4.2** The system should be available on all web browsers.
+  - **2.4.3** The system should be accessible at all times except the maintenance periods.
+  - **2.4.4** If the system crashes down it should be reachable in 48 hours.
 
 ### 2.5 Maintainability
   - **2.5.1** The system shall have a base code of complexity lower than N^3.
