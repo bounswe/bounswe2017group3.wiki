@@ -135,9 +135,13 @@
   - **2.4.4** If the system crashes down it should be reachable in 48 hours.
   - **2.4.5** Application language should be English.
 
-### 2.5 Maintainability
-  - **2.5.1** The system shall have a base code of complexity lower than N^3.
+### 2.5 Database
+  - **2.5.1** The database system shall have administrators.
+  - **2.5.2** Database tables should be consistent and simple.
 
-### 2.6 Database
-  - **2.6.1** The database system shall have administrators.
-  - **2.6.2** Database tables should be consistent and simple.
+### 2.6 Annotations
+  - **2.6.1** The W3C Web Annotation Data Model shall be used to annotate items.
+  - **2.6.2** The annotations should be stored and retrieved in accordance with the the Web Annotation Protocol.
+  - **2.6.3** The annotations should be tested to assure validity.
+  - **2.6.4** A web browser plugin (Firefox) that enables users to create and visualize annotations for items should be provided.
+
