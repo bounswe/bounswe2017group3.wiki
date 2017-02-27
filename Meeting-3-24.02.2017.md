@@ -1,10 +1,11 @@
 ## Before Meeting
-- We have read the description and had ideas about the requirements of the project.
+- Inspected mock up tools.
+- Rewieved the requirements.
 
 ## Meeting Details
 
 ### Date & Time
-17.02.2017 17.00-18.00
+24.02.2017 17.00-18.30
 
 ### Location
 BM Student Lounge
