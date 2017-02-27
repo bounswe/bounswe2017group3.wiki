@@ -1,6 +1,6 @@
 ## Before Meeting
 - Inspected mock up tools.
-- Rewieved the requirements.
+- Reviewed the requirements.
 
 ## Meeting Details
 
@@ -22,7 +22,7 @@ BM Student Lounge
 
 ### Agenda
 - Worked on organizing details of requirements.
-- Worked on the glossary.
+- Worked on the glossary of requirements.
 - Inspected various mock-up tools.
 - Created a draft mock-up plan.
 
