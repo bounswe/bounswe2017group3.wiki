@@ -1,4 +1,4 @@
-## Web design template:
+## Web Application Mockup
 
 ### Main Page - Guest
 
@@ -29,7 +29,7 @@
 ![group page copy](https://cloud.githubusercontent.com/assets/13895224/23330381/800a1cb8-fb5d-11e6-8fb5-c25d8d1879b4.png)
 
 
-## Mobile Design Template
+## Mobile Application Mockup
 
 ### Sign Up Page
 
