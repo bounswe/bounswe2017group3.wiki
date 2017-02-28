@@ -12,6 +12,7 @@
 
 # Project
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
+- [Mock Up](https://github.com/bounswe/bounswe2017group3/wiki/Mock-Up)
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
