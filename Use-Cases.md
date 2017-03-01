@@ -19,10 +19,15 @@ Precondition:
 none
 
 Steps:
+
 1. Guest enters the home page.
+
 2. Guest clicks to the "Sign Up" button.
+
 3. Guest fills out the registration form.
+
 4. Guest recieves confirmation email.
+
 5. Guest confirms their email adress.
 
 Postcondition:
@@ -40,8 +45,11 @@ Preconditions:
 Being a user.
 
 Steps:
+
 1. User enters the home page.
+
 2. User clicks to the login button.
+
 3. User enters username or email adress and password.
 
 Postcondition:
@@ -59,10 +67,15 @@ Precondition:
 User shall log in.
 
 Steps:
+
 1. User clicks on "Create a new event" button.
+
 2. User is directed to "New Event" page.
+
 3. User fills out event information.
+
 4. User sets privacy options.
+
 5. User sends invitations.
 
 Postcondition:
@@ -80,10 +93,15 @@ Precondition:
 User shall log in.
 
 Steps:
+
 1. User clicks on "Create a new group" button.
+
 2. User is directed to "New Group" page.
+
 3. User fills out group information.
+
 4. User sets privacy options.
+
 5. User sends invitations.
 
 Postcondition:
@@ -101,14 +119,20 @@ Precondition:
 None
 
 Steps:
+
 1. Actor enters the home page.
+
 2. Writes keyword in the search box.
+
 3. Actor can click on the "Advanced Search" button to open the advanced search panel.
+
 4. Actor can filter results in the advanced search panel.
 <!-- 
 Specify advanced search options. Event, group, tag, user ...
 -->
+
 5. Guests can only see the results whose privacy options are set to public.
+
 6. Users can see the results of the groups and events which he or she is a member of, as well.
 <!--
 Specify item privacy options. Group, user, tag ...
