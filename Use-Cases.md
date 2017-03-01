@@ -1,3 +1,4 @@
+#Use Case Diagram
 <!-- Use Case Diagram
 
 Guest: Registration, Search
@@ -6,137 +7,145 @@ User: Log in, Search, Create a new item, Edit an item, Edit profile, change syst
 
 -->
 
+#Use Cases
+##Use Case 1
 
-#Use Case 1
+**Actor:** Guest 
 
-Actor: 
-Guest 
-
-Goal: 
+**Goal:** 
 Registration to the system
 
-Precondition: 
+**Precondition:** 
 none
 
-Steps:
+**Steps:**
 
-1. Guest enters the home page.
+**1.** Guest enters the home page.
 
-2. Guest clicks to the "Sign Up" button.
+**2.** Guest clicks to the "Sign Up" button.
 
-3. Guest fills out the registration form.
+**3.** Guest fills out the registration form.
 
-4. Guest recieves confirmation email.
+**4.** Guest receives confirmation email.
 
-5. Guest confirms their email adress.
+**5.** Guest confirms their email address.
 
-Postcondition:
+**Postconditions:**
+
 New account is created and registered to the system.
 
-#Use case 2
+##Use Case 2
 
-Actors:
+**Actor:**
 User
 
-Goal:
-To login.
+**Goal:**
+To login to the system.
 
-Preconditions:
+**Preconditions:**
 Being a user.
 
-Steps:
+**Steps:**
 
-1. User enters the home page.
+**1.** User enters the home page.
 
-2. User clicks to the login button.
+**2.** User clicks to the login button.
 
-3. User enters username or email adress and password.
+**3.** User enters username or email address and password.
 
-Postcondition:
+**Postconditions:**
+
 If username and password are correct, user logs in and is redirected to their home page. Otherwise, user is redirected back to login page and receives a warning message "Username or password is not valid.".
 
-#Use Case 3
+##Use Case 3
 
-Actor:
+**Actor:**
 User
 
-Goal:
+**Goal:**
 Create an event.
 
-Precondition:
+**Precondition:**
 User shall log in.
 
-Steps:
+**Steps:**
 
-1. User clicks on "Create a new event" button.
+**1.** User clicks on "Create a new event" button.
 
-2. User is directed to "New Event" page.
+**2.** User is directed to "New Event" page.
 
-3. User fills out event information.
+**3.** User fills out event information.
 
-4. User sets privacy options.
+**4.** User sets privacy options of the event.
 
-5. User sends invitations.
+**5.** User sends invitations.
 
-Postcondition:
-System creates this new event. If user doesn't choose a moderator, system appoints creator of the event as the moderator.
+**Postconditions:**
 
-#Use Case 4
+The system creates this new event. If user doesn't choose a moderator, the system appoints creator of the event as the moderator.
 
-Actor:
+If the privacy options of the event is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
+
+##Use Case 4
+
+**Actor:**
 User
 
-Goal:
+**Goal:**
 Create a group
 
-Precondition:
+**Precondition:**
 User shall log in.
 
-Steps:
+**Steps:**
 
-1. User clicks on "Create a new group" button.
+**1.** User clicks on "Create a new group" button.
 
-2. User is directed to "New Group" page.
+**2.** User is directed to "New Group" page.
 
-3. User fills out group information.
+**3.** User fills out group information.
 
-4. User sets privacy options.
+**4.** User sets privacy options.
 
-5. User sends invitations.
+**5.** User sends invitations.
 
-Postcondition:
-System creates this new group. If user doesn't choose a moderator, system appoints creator of the group as the moderator.
+**Postconditions:**
 
-#Use Case 5 
+The system creates this new group. If user doesn't choose a moderator, system appoints creator of the group as the moderator.
 
-Actor:
+If the privacy options of the event is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
+
+##Use Case 5 
+
+**Actor:**
 User or Guest
 
-Goal: 
+**Goal:** 
 Search an item
 
-Precondition:
+**Precondition:**
 None
 
-Steps:
+**Steps:**
 
-1. Actor enters the home page.
+**1.** Actor enters the home page.
 
-2. Writes keyword in the search box.
+**2.** Actor types keyword which he/she wants to look for in the search box.
 
-3. Actor can click on the "Advanced Search" button to open the advanced search panel.
+**3.** Actor clicks on the "Advanced Search" button to open the advanced search panel if he/she wants to use advanced search.
 
-4. Actor can filter results in the advanced search panel.
+**4.** Actor can filter results in the advanced search panel.
 <!-- 
 Specify advanced search options. Event, group, tag, user ...
 -->
 
-5. Guests can only see the results whose privacy options are set to public.
+**5.** Guests can only see the results whose privacy options are set to public.
 
-6. Users can see the results of the groups and events which he or she is a member of, as well.
+**6.** Users can see the results of the groups and events which he or she is a member of, as well.
 <!--
 Specify item privacy options. Group, user, tag ...
 -->
 
-Postcondition:
-If user makes an advanced search, system shows the filtered results. Keyword is added to the users search history. If guest makes a search, system shows the results.
+**Postcondition:**
+
+If user makes an advanced search, the system shows the filtered results. Keyword is added to the users search history. If guest makes a search, the system shows the results.
