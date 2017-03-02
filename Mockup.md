@@ -2,15 +2,15 @@
 
 ### Main Page - Guest
 
-![main page - guest](https://cloud.githubusercontent.com/assets/13895224/23330370/43bc14a0-fb5d-11e6-814f-bae5cde92d9b.png)
+![main page - guest](https://cloud.githubusercontent.com/assets/13895224/23517359/ca7d5ed0-ff78-11e6-8d6c-7f6c46abba1c.png)
 
-### Sign In Page
+### Sign Up Page
 
-![sign in](https://cloud.githubusercontent.com/assets/13895224/23330375/5404575a-fb5d-11e6-8af4-1989644c8bb0.png)
+![sign up](https://cloud.githubusercontent.com/assets/13895224/23330375/5404575a-fb5d-11e6-8af4-1989644c8bb0.png)
 
 ### Main Page - User
 
-![main page - user](https://cloud.githubusercontent.com/assets/13895224/23330373/4bdd1fda-fb5d-11e6-8d83-5997622910fe.png)
+![main page - user](https://cloud.githubusercontent.com/assets/13895224/23517360/caa0e558-ff78-11e6-9591-77c8a25561c8.png)
 
 ### Create Event Page
 
