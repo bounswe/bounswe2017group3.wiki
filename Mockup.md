@@ -38,9 +38,6 @@
 ### Search Page
 ![search page](https://cloud.githubusercontent.com/assets/25687182/23524225/baea3d18-ff9a-11e6-9a0b-bc686293c7c0.png)
 
-### Create Event Page
-![create event page](https://cloud.githubusercontent.com/assets/9717121/23385324/e633d71c-fd57-11e6-941d-451f6c98b718.png)
-
 ### Groups
 ![groups](https://cloud.githubusercontent.com/assets/25687182/23525624/28bc4fac-ffa0-11e6-8e74-73b04db707cb.png)
 
@@ -52,6 +49,9 @@
 
 ### Group Page2
 ![group page](https://cloud.githubusercontent.com/assets/9717121/23385334/f1304d30-fd57-11e6-93fd-e81ba0b1a8b9.png)
+
+### Create Event Page
+![create event page](https://cloud.githubusercontent.com/assets/9717121/23385324/e633d71c-fd57-11e6-941d-451f6c98b718.png)
 
 ### Moderator Page
 ![moderator page](https://cloud.githubusercontent.com/assets/9717121/23385343/f8f12ba2-fd57-11e6-87e5-07106a6d9e62.png)
