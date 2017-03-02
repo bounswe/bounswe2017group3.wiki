@@ -16,6 +16,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 # Project Documentation
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
 - [Mock Ups](https://github.com/bounswe/bounswe2017group3/wiki/Mockup)
+- [Use Cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases)
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
