@@ -12,7 +12,7 @@
 
 # Project Documentation
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
-- [Mock Ups](https://github.com/bounswe/bounswe2017group3/wiki/Mock-Up)
+- [Mock Ups](https://github.com/bounswe/bounswe2017group3/wiki/MockUp)
 - [Use Cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases)
 
 # Planning
