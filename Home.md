@@ -13,11 +13,11 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Murat Toygar](https://github.com/bounswe/bounswe2017group3/wiki/Murat-Toygar)
 - [Mert Kalaylıoğlu](https://github.com/bounswe/bounswe2017group3/wiki/Mert-Kalayl%C4%B1o%C4%9Flu)
 
-#Project
+# Project Documentation
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
-- [Mock Up](https://github.com/bounswe/bounswe2017group3/wiki/Mockup)
+- [Mock Ups](https://github.com/bounswe/bounswe2017group3/wiki/Mockup)
 
-#Planning
+# Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
 
 # Researches
