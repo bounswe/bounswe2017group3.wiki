@@ -30,6 +30,7 @@ BM Student Lounge
 - Requirements documentation will be completed.
 - Mock up tool will be chosen.
 - Initial mock up will be created. 
+
 ## Action Points
 
 | Assignment    | Assignee      | Deadline  |
