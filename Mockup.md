@@ -12,13 +12,10 @@
 ### Create Event Page
 ![create event](https://cloud.githubusercontent.com/assets/13895224/23330377/6a58d42c-fb5d-11e6-80b5-c699f43f48c1.png)
 
-### Groups
-![groups](https://cloud.githubusercontent.com/assets/25687182/23525624/28bc4fac-ffa0-11e6-8e74-73b04db707cb.png)
-
 ### Create Group Page
 ![create group](https://cloud.githubusercontent.com/assets/13895224/23330378/77019650-fb5d-11e6-8e2f-8a84b55e74b8.png)
 
-### Group Page (Particular Group)
+### Group Page
 ![group page](https://cloud.githubusercontent.com/assets/13895224/23330380/7bb45cf0-fb5d-11e6-9fef-208295de4724.png)
 
 ### Annotation Example
@@ -43,6 +40,9 @@
 
 ### Create Event Page
 ![create event page](https://cloud.githubusercontent.com/assets/9717121/23385324/e633d71c-fd57-11e6-941d-451f6c98b718.png)
+
+### Groups
+![groups](https://cloud.githubusercontent.com/assets/25687182/23525624/28bc4fac-ffa0-11e6-8e74-73b04db707cb.png)
 
 ### Create Group Page
 ![create group page](https://cloud.githubusercontent.com/assets/9717121/23385328/e91cc9de-fd57-11e6-8342-bdd9e0f3db99.png)
