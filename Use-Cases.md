@@ -143,9 +143,27 @@ Specify advanced search options. Event, group, tag, user ...
 **5.** Guests can only see the results whose privacy options are set to public.
 
 **6.** Users can see the results of the groups and events which he or she is a member of, as well.
-<!--
-Specify item privacy options. Group, user, tag ...
--->
+
+##Use Case 6 
+
+**Actor:**
+User
+
+**Goal:** 
+Create content
+
+**Precondition:**
+Being a member of a group or an event
+
+**Steps:**
+
+**1.** User enters the group/event page.
+
+**2.** User basicly writes the text into the textbox and adds video/images if desires.
+
+**3.** To add video/image, user either uploads the content from its disc or add the link of the content to the textbox.
+
+**4.** Upon preparation of the content, user shares it by clicking the share button.
 
 **Postcondition:**
 
