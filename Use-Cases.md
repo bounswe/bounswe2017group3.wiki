@@ -144,6 +144,10 @@ Specify advanced search options. Event, group, tag, user ...
 
 **6.** Users can see the results of the groups and events which he or she is a member of, as well.
 
+**Postcondition:**
+
+If user makes an advanced search, the system shows the filtered results. Keyword is added to the users search history. If guest makes a search, the system shows the results.
+
 ##Use Case 6 
 
 **Actor:**
