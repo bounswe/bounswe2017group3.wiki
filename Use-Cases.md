@@ -161,10 +161,10 @@ Being a member of a group or an event
 
 **2.** User basicly writes the text into the textbox and adds video/images if desires.
 
-**3.** To add video/image, user either uploads the content from its disc or add the link of the content to the textbox.
+**3.** To add video/images, user either uploads the content from his/her disc or add the link of the content to the textbox.
 
 **4.** Upon preparation of the content, user shares it by clicking the share button.
 
 **Postcondition:**
 
-If user makes an advanced search, the system shows the filtered results. Keyword is added to the users search history. If guest makes a search, the system shows the results.
+The post will be shared on the wall of the group/event.
