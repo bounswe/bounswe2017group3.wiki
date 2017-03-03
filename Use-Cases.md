@@ -165,7 +165,7 @@ Being a member of a group or an event
 
 **2.** User basicly writes the text into the textbox and adds video/images if desires.
 
-**3.** To add video/images, user either uploads the content from his/her disc or add the link of the content to the textbox.
+**3.** To add video/images, user either uploads the content from his/her disc or adds the link of the content to the textbox.
 
 **4.** Upon preparation of the content, user shares it by clicking the share button.
 
