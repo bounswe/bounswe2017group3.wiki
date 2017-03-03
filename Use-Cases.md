@@ -106,9 +106,11 @@ User shall log in.
 
 **3.** User fills out group information.
 
-**4.** User sets privacy options.
+**4.** User chooses group theme from a dropdown menu.
 
-**5.** User sends invitations.
+**5.** User sets privacy options.
+
+**6.** User sends invitations.
 
 **Postconditions:**
 
