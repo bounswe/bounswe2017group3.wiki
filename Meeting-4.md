@@ -1,6 +1,6 @@
 ## Note About meetings
 
-- We have decided to split weekly meetings into two or three parts/groups to increase efficiency. (So below there are the details of the two meetings of this week.)
+We have decided to split weekly meetings into two or three parts/groups to increase efficiency. (So below there are the details of the two meetings of this week.)
 
 # Meeting Part 1
 
