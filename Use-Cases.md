@@ -208,3 +208,30 @@ User shall log in.
 If the privacy options of the any user information is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
 
 If the privacy options of the group/event is set to public, then it can be seen by guests. Otherwise, it can be seen only by members.
+
+##Use Case 9
+
+**Actor:**
+User
+
+**Goal:**
+Add tag to content or group/event.
+
+**Precondition:**
+User shall log in.
+
+**Steps:**
+
+**1.** To add a tag to group/event on the creating group/event page, user clicks on "Add tags" button.
+
+**2.** User is directed to "Add Tags" window and can choose tags from list then clicks "Add" button. To finish the adding tags process user clicks "Done" button.
+
+**3.** To add a tag to a content, user clicks on "+" button next to "Tags" title on the "Share Content" window.
+
+**4.** User is directed to "Add Tags" window and can choose tags from list then clicks "Add" button. To finish sharing process with tags, user clicks "Share" button.
+
+**Postconditions:**
+
+New group/event is created with tags.
+
+Content is shared with tags.
