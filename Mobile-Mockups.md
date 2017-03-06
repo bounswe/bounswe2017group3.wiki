@@ -1,35 +1,48 @@
-## 1. Sign Up Page
-![sign up](https://cloud.githubusercontent.com/assets/9717121/23385296/c6e49f40-fd57-11e6-8609-b9b9d4126441.png)
+## 16. Event Page - Creator View
+![event page - creator view](https://cloud.githubusercontent.com/assets/25683353/23631217/74184bee-02c6-11e7-83de-51f9479acfc1.png)
 
-## 2. Log In Page
-![log in](https://cloud.githubusercontent.com/assets/9717121/23385301/cc925cc0-fd57-11e6-8667-8aa963511cc1.png)
+## 17. Event Page - Creator View - Change Privacy
+![event page - creator view - change privacy]
+(https://cloud.githubusercontent.com/assets/25683353/23631371/e9808f40-02c6-11e7-9053-3235ed4a0c09.png)
 
-## 3. User Homepage
-![user - homepage](https://cloud.githubusercontent.com/assets/9717121/23385308/d7682670-fd57-11e6-9fab-f6a4a58f3fd2.png)
+## 18. Group Page - Seminar Event Added
+![group page - seminar event added](https://cloud.githubusercontent.com/assets/25683353/23631418/18ae020c-02c7-11e7-86bc-00849cd689fa.png)
 
-## 4. Guest Homepage
-![guest - homepage](https://cloud.githubusercontent.com/assets/9717121/23385316/da8cb2f8-fd57-11e6-8181-2baf1a1a96c1.png)
+## 19. Group Page - Share Content
+![group page - share content](https://cloud.githubusercontent.com/assets/25683353/23631467/4dd89b9a-02c7-11e7-998a-68879a6f6709.png)
 
-## 5. Search Page
-![search page](https://cloud.githubusercontent.com/assets/25687182/23524225/baea3d18-ff9a-11e6-9a0b-bc686293c7c0.png)
+## 20. Group Page - Share Content - Add Tag
+![group page - share content - add tag](https://cloud.githubusercontent.com/assets/25683353/23631517/74601dce-02c7-11e7-9e20-7ae236d9f1f0.png)
 
-## 6. Groups
-![groups](https://cloud.githubusercontent.com/assets/25687182/23525624/28bc4fac-ffa0-11e6-8e74-73b04db707cb.png)
+## 21. Group Page - Group Followed
+![group page - group followed](https://cloud.githubusercontent.com/assets/25683353/23631568/9d039102-02c7-11e7-8648-a94bbdd9ad11.png)
 
-## 7. Create Group Page
-![create group page](https://cloud.githubusercontent.com/assets/9717121/23385328/e91cc9de-fd57-11e6-8342-bdd9e0f3db99.png)
+## 22. Group Page - Follow Button Hover
+![group page - follow button hover](https://cloud.githubusercontent.com/assets/25683353/23631569/9d036f1a-02c7-11e7-9a4a-d63c515d9ff2.png)
 
-## 8. Group Page
-![group page 1](https://cloud.githubusercontent.com/assets/25687182/23525085/48a77370-ff9e-11e6-8883-0b1592291877.png)
+## 23. Search
+![search](https://cloud.githubusercontent.com/assets/25683353/23631572/9d10be9a-02c7-11e7-8a82-d1ef4af7dd1d.png)
 
-## 9. Group Page2
-![group page](https://cloud.githubusercontent.com/assets/9717121/23385334/f1304d30-fd57-11e6-93fd-e81ba0b1a8b9.png)
+## 24. Search - Group Followed
+![search - group followed](https://cloud.githubusercontent.com/assets/25683353/23631570/9d0a02bc-02c7-11e7-9c8f-474373c4c853.png)
 
-## 10. Create Event Page
-![create event page](https://cloud.githubusercontent.com/assets/9717121/23385324/e633d71c-fd57-11e6-941d-451f6c98b718.png)
+## 25. Search - Follow Button Hover
+![search - follow button hover](https://cloud.githubusercontent.com/assets/25683353/23631571/9d0e79dc-02c7-11e7-90d4-0cb92ca401d5.png)
 
-## 11. Moderator Page
-![moderator page](https://cloud.githubusercontent.com/assets/9717121/23385343/f8f12ba2-fd57-11e6-87e5-07106a6d9e62.png)
+## 26. Moderator Page
+![moderator page](https://cloud.githubusercontent.com/assets/25683353/23631573/9d16eb94-02c7-11e7-8bdf-12e99a441dc3.png)
 
-## 12. Annotation Example
-![annotation example](https://cloud.githubusercontent.com/assets/9717121/23385346/fd0dfdb4-fd57-11e6-98cd-eee5e2ddf446.png)
+## 27. Moderator Page - Pending Join Requests
+![moderator page - pending join requests](https://cloud.githubusercontent.com/assets/25683353/23631575/9d2b7c26-02c7-11e7-8a45-b3bff820595b.png)
+
+## 28. Moderator Page - Add Users to Group
+![moderator page - add users to group](https://cloud.githubusercontent.com/assets/25683353/23631576/9d2f0c6a-02c7-11e7-89b1-83f7b5cc5a6d.png)
+
+## 29. Moderator Page - Change Privacy
+![moderator page - change privacy](https://cloud.githubusercontent.com/assets/25683353/23631577/9d2fa102-02c7-11e7-8357-0e3dca56d2af.png)
+
+## 30. Moderator Page - Change Template
+![moderator page - change template](https://cloud.githubusercontent.com/assets/25683353/23631578/9d38ab08-02c7-11e7-8264-75c7509d69ec.png)
+
+## 31. Moderator Page - Changed Template
+![moderator page - changed template](https://cloud.githubusercontent.com/assets/25683353/23631579/9d3e01ac-02c7-11e7-9673-02ee9965f508.png)
