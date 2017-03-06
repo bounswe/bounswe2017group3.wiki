@@ -1,5 +1,5 @@
 #Use Case Diagram
-![](http://oi64.tinypic.com/eqcmt4.jpg)
+![](https://cloud.githubusercontent.com/assets/9639399/23630485/976dc0ca-02bb-11e7-8cb4-5e066fd245e0.png)
 
 #Use Cases
 ##Use Case 1
