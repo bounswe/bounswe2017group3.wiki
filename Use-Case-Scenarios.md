@@ -1,0 +1,38 @@
+# Scenario 1 
+
+Kerem is a teenager who loves science fiction and is a fan of Doctor Who. He wants to find someone who he can talk about the series.
+
+### Actions:
+
+**1.** Kerem enters the home page.
+
+**2.** He types "Doctor Who" to the search box. 
+
+**3.** He finds a group named "Doctor Who Fanatics" from all results.
+
+**4.** He returns back to the homepage to sign up so that he can join the group.
+
+**5.** He signs up.
+
+**6.** He searches for "Doctor Who" by group this time.
+
+**7.** He sends a join request to "Doctor Who Fanatics".
+
+**8.** He posts "Anyone who is really impatient for next season?" to the group.
+ 
+# Scenario 2 
+
+Sema is a new student at Bogazici University and likes playing badminton. However, she unables to find someone to play with her. So, she logs in our platform and wants to find someone who can play with her.
+
+### Actions: 
+
+**1.** Sema logs in the platform.
+
+**2.** She searches for "badminton boun sport" by tag. 
+
+**3.** She finds an event named "BOUN Badminton Weekend" which is arranged for the next weekend.   
+
+**4.** She joins the event.
+
+**5.** She adds the comment "I am looking forward to this weekend" to the event page.
+ 
