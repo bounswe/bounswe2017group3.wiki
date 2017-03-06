@@ -199,7 +199,7 @@ User shall log in.
 
 **2.** User is directed to privacy settings window and can change one of the his/her personal information to privacy/public.
 
-**3.** To change privacy of event or group, moderator clicks on "Change Privacy" button on profile page of group/event.
+**3.** To change privacy of event or group, moderator clicks on "Change Privacy" button on moderator page of group/event.
 
 **4.** Moderator is directed to privacy settings window and can change it to public/private.
 
