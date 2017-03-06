@@ -181,3 +181,29 @@ Owner of a text/image content
 **Postcondition:**
 
 The post will have an annotation, and that will enhance the user experience.
+
+##Use Case 8
+
+**Actor:**
+User/Moderator
+
+**Goal:**
+Privacy settings.
+
+**Precondition:**
+User shall log in.
+
+**Steps:**
+
+**1.** To change privacy of user's any personal information, user clicks on "Eye" button on his/her profile.
+
+**2.** User is directed to privacy settings window and can change one of the his/her personal information to privacy/public.
+
+**3.** To change privacy of event or group, moderator clicks on "Change Privacy" button on profile page of group/event.
+
+**4.** Moderator is directed to privacy settings window and can change it to public/private.
+
+**Postconditions:**
+
+If the privacy options of the any user information is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
+If the privacy options of the group/event is set to public, then it can be seen by guests. Otherwise, it can be seen only by members.
