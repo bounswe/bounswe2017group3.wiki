@@ -188,7 +188,7 @@ The post will have an annotation, and that will enhance the user experience.
 User/Moderator
 
 **Goal:**
-Privacy settings.
+Change privacy settings.
 
 **Precondition:**
 User shall log in.
