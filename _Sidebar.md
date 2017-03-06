@@ -12,8 +12,11 @@
 
 # Project Documentation
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
-- [Mockups](https://github.com/bounswe/bounswe2017group3/wiki/MockUp)
 - [Use Cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases)
+
+# Mockups
+- [Web Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Web-Mockups)
+- [Mobile Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Mobile-Mockups)
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
