@@ -174,3 +174,26 @@ Being a member of a group or an event
 **Postcondition:**
 
 The post will be shared on the wall of the group/event.
+
+##Use Case 7
+
+**Actor:**
+User
+
+**Goal:** 
+Annotation of the content
+
+**Precondition:**
+Owner of a text/image content
+
+**Steps:**
+
+**1.** User designates the parts of the content which are going to be annotated. The annotated content must be image or text, videos cannot be annotated.
+
+**2.** User basicly writes the related annotation to designates parts.
+
+**3.** Upon completion of the annotated post, annotated part will appear in a frame, and when mouse over the annotation will appear on the page.
+
+**Postcondition:**
+
+The post will have an annotation, and that will enhance the user experience.
