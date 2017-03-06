@@ -8,3 +8,6 @@ _Albert Einstein:_
 - Education is what remains after one has forgotten what one has learned in school.
 
 ![](https://i.ytimg.com/vi/euf4E71K-Lg/maxresdefault.jpg)
+
+### Contact
+onurorhanster@gmail.com
