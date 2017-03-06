@@ -15,8 +15,11 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 
 # Project Documentation
 - [Requirements](https://github.com/bounswe/bounswe2017group3/wiki/Requirements)
-- [Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Mockup)
 - [Use Cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases)
+
+# Mockups
+- [Web Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Web-Mockups)
+- [Mobile Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Mobile-Mockups)
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
