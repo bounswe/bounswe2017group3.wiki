@@ -1,12 +1,5 @@
 #Use Case Diagram
 ![](http://oi64.tinypic.com/eqcmt4.jpg)
-<!-- Use Case Diagram
-
-Guest: Registration, Search
-User: Log in, Search, Create a new item, Edit an item, Edit profile, change system preferences, view other users' profiles
-
-
--->
 
 #Use Cases
 ##Use Case 1
@@ -73,13 +66,11 @@ User shall log in.
 
 **1.** User clicks on "Create a new event" button.
 
-**2.** User is directed to "New Event" page.
+**2.** User is directed to "Create Event" page.
 
 **3.** User fills out event information.
 
-**4.** User sets privacy options of the event.
-
-**5.** User sends invitations.
+**4.** User sends invitations.
 
 **Postconditions:**
 
@@ -102,15 +93,11 @@ User shall log in.
 
 **1.** User clicks on "Create a new group" button.
 
-**2.** User is directed to "New Group" page.
+**2.** User is directed to "Create Group" page.
 
 **3.** User fills out group information.
 
-**4.** User chooses group theme from a dropdown menu.
-
-**5.** User sets privacy options.
-
-**6.** User sends invitations.
+**4.** User sends invitations.
 
 **Postconditions:**
 
@@ -137,10 +124,7 @@ None
 
 **3.** Actor clicks on the "Advanced Search" button to open the advanced search panel if he/she wants to use advanced search.
 
-**4.** Actor can filter results in the advanced search panel.
-<!-- 
-Specify advanced search options. Event, group, tag, user ...
--->
+**4.** Actor can filter results by selecting options which are searching by group, tag, user, event and keyword.
 
 **5.** Guests can only see the results whose privacy options are set to public.
 
