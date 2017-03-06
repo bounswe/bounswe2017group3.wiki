@@ -226,9 +226,7 @@ User shall log in.
 
 **2.** User is directed to "Add Tags" window and can choose tags from list then clicks "Add" button. To finish the adding tags process user clicks "Done" button.
 
-**3.** To add a tag to a content, user clicks on "+" button next to "Tags" title on the "Share Content" window.
-
-**4.** User is directed to "Add Tags" window and can choose tags from list then clicks "Add" button. To finish sharing process with tags, user clicks "Share" button.
+**3.** To add a tag to a content, user types name of tag on empty block and clicks "+" button on the "Share Content" window.
 
 **Postconditions:**
 
