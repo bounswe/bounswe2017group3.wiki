@@ -206,4 +206,5 @@ User shall log in.
 **Postconditions:**
 
 If the privacy options of the any user information is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
+
 If the privacy options of the group/event is set to public, then it can be seen by guests. Otherwise, it can be seen only by members.
