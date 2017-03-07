@@ -72,7 +72,7 @@ Zeynep is an MIS student who wants to give private lesson about Maths. She wants
 
 **3.** She types private lesson to the search box. 
 
-**4.** She finds a public group named "Private Lesson Advertisements". 
+**4.** She finds a group named "Private Lesson Advertisements". 
 
 **5.** She enters this group. 
 
