@@ -50,7 +50,7 @@ Ekin is interested in go pro. She enjoys watching go pro videos or sharing her o
 
 **4.** She posts on the general forum asking if others would like to be in such a group.
 
-**5.** About 30 people responds it positive.
+**5.** About 30 people respond it positive.
 
 **6.** She creates a group named "go pro".
 
