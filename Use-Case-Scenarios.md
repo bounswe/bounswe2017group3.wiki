@@ -35,4 +35,28 @@ Sema is a new student at Bogazici University and likes playing badminton. Howeve
 **4.** She joins the event.
 
 **5.** She adds the comment "I am looking forward to this weekend" to the event page.
+
+# Scenario 3
+
+Ekin is interested in go pro. She enjoys watching go pro videos or sharing her own videos. 
+
+### Actions: 
+
+**1.** Ekin logs in the platform.
+
+**2.** Searches for a group about go pro.
+
+**3.** She can not find a relative group.
+
+**4.** She posts on the general forum asking if others would like to be in such a group.
+
+**5.** About 30 people responds it positive.
+
+**6.** She creates a group named "go pro".
+
+**7.** She chooses a theme for the group.
+
+**8.** She adds those people who have commented on they would like to join such a team.
+
+**9.** She shares her videos on the group.
  
