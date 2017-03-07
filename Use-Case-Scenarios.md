@@ -59,4 +59,22 @@ Ekin is interested in go pro. She enjoys watching go pro videos or sharing her o
 **8.** She adds those people who have commented on they would like to join such a team.
 
 **9.** She shares her videos on the group.
+
+# Scenario 4
+
+Zeynep is an MIS student who wants to give private lesson about Maths. She wants to find someone who searchs a private lesson about Maths.
+
+### Actions:
+
+**1.** Zeynep logs in the platform.
+
+**2.** She enters the home page.
+
+**3.** She types private lesson to the search box. 
+
+**4.** She finds a public group named "Private Lesson Advertisements". 
+
+**5.** She enters this group. 
+
+**6.** She posts a Maths private lesson post.
  
