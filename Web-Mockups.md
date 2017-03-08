@@ -31,13 +31,13 @@
 ## 11. Group Page
 ![group page](https://cloud.githubusercontent.com/assets/13895224/23610278/aa7c47e0-027a-11e7-9283-eb9cd6d27b39.png)
 
-## 12. Group Page - Guest View
+## 12. Group Page - Non-member View
 ![group page - non-user viewer](https://cloud.githubusercontent.com/assets/13895224/23610280/aa8b9844-027a-11e7-984e-49b5b7d1dd85.png)
 
-## 13. Group Page - Guest View - Group Followed
+## 13. Group Page - Non-member View - Group Followed
 ![group page - non-user viewer - follow button_click](https://cloud.githubusercontent.com/assets/13895224/23610279/aa7fad72-027a-11e7-9065-cea8e2c35d67.png)
 
-## 14. Group Page - Guest View - Follow Button Hover
+## 14. Group Page - Non-member View - Follow Button Hover
 ![group page - non-user viewer - following_hover](https://cloud.githubusercontent.com/assets/13895224/23610268/aa52fed0-027a-11e7-9bcc-647bb36c40e1.png)
 
 ## 15. Create Event
