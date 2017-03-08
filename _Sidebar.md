@@ -28,6 +28,7 @@
 - [Meeting 2](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-2-17.02.2017)
 - [Meeting 3](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-3-24.02.2017)
 - [Meeting 4](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-4)
+- [Meeting 5](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-5)
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
