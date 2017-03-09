@@ -22,7 +22,7 @@ Kerem is a teenager who loves science fiction and is a fan of Doctor Who. He wan
  
 # Scenario 2 
 
-Sema is a new student at Bogazici University and likes playing badminton. However, she unables to find someone to play with her. So, she logs in our platform and wants to find someone who can play with her.
+Sema is a new student at Bogazici University and likes playing badminton. However, she is unable to find someone to play with her. So, she logs in our platform and wants to find someone who can play with her.
 
 ### Actions: 
 
@@ -62,7 +62,7 @@ Ekin is interested in go pro. She enjoys watching go pro videos or sharing her o
 
 # Scenario 4
 
-Zeynep is an MIS student who wants to give private lesson about Maths. She wants to find someone who searchs a private lesson about Maths.
+Zeynep is an MIS student who wants to give private lesson about Maths. She wants to find someone who is searching a private lesson about Maths.
 
 ### Actions:
 
