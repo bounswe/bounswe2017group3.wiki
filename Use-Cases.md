@@ -57,7 +57,7 @@ If username and password are correct, user logs in and is redirected to their ho
 User
 
 **Goal:**
-Create an event.
+To create an event.
 
 **Precondition:**
 User shall log in.
@@ -84,7 +84,7 @@ If the privacy options of the event is set to public, then it can be seen by gue
 User
 
 **Goal:**
-Create a group
+To create a group
 
 **Precondition:**
 User shall log in.
@@ -111,7 +111,7 @@ If the privacy options of the event is set to public, then it can be seen by gue
 User or Guest
 
 **Goal:** 
-Search an item
+To search an item
 
 **Precondition:**
 None
@@ -120,7 +120,7 @@ None
 
 **1.** Actor enters the home page.
 
-**2.** Actor types keyword which he/she wants to look for in the search box.
+**2.** Actor types the keyword which he/she wants to look for in the search box.
 
 **3.** Actor clicks on the "Advanced Search" button to open the advanced search panel if he/she wants to use advanced search.
 
@@ -140,7 +140,7 @@ If user makes an advanced search, the system shows the filtered results. Keyword
 User
 
 **Goal:** 
-Create content
+To create content
 
 **Precondition:**
 Being a member of a group or an event
@@ -149,7 +149,7 @@ Being a member of a group or an event
 
 **1.** User enters the group/event page.
 
-**2.** User basicly writes the text into the textbox and adds video/images if desires.
+**2.** User writes the text into the textbox and adds video/images if desires.
 
 **3.** To add video/images, user either uploads the content from his/her disc or adds the link of the content to the textbox.
 
@@ -174,7 +174,7 @@ Owner of a text/image content
 
 **1.** User designates the parts of the content which are going to be annotated. The annotated content must be image or text, videos cannot be annotated.
 
-**2.** User basicly writes the related annotation to designates parts.
+**2.** User writes the related annotation to designates parts.
 
 **3.** Upon completion of the annotated post, annotated part will appear in a frame, and when mouse over the annotation will appear on the page.
 
@@ -188,14 +188,14 @@ The post will have an annotation, and that will enhance the user experience.
 User/Moderator
 
 **Goal:**
-Change privacy settings.
+To change the privacy settings.
 
 **Precondition:**
 User shall log in.
 
 **Steps:**
 
-**1.** To change privacy of user's any personal information, user clicks on "Eye" button on his/her profile.
+**1.** To change the privacy of user's any personal information, user clicks on "Eye" button on his/her profile.
 
 **2.** User is directed to privacy settings window and can change one of the his/her personal information to privacy/public.
 
@@ -215,7 +215,7 @@ If the privacy options of the group/event is set to public, then it can be seen 
 User
 
 **Goal:**
-Add tag to content or group/event.
+To add tag to content or group/event.
 
 **Precondition:**
 User shall log in.
@@ -226,7 +226,7 @@ User shall log in.
 
 **2.** User is directed to "Add Tags" window and can choose tags from list then clicks "Add" button. To finish the adding tags process user clicks "Done" button.
 
-**3.** To add a tag to a content, user types name of tag on empty block and clicks "+" button on the "Share Content" window.
+**3.** User types the name of tag on empty block and clicks "+" button on the "Share Content" window.
 
 **Postconditions:**
 
