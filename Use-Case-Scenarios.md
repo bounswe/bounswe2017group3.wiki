@@ -78,3 +78,24 @@ Zeynep is an MIS student who wants to give private lesson about Maths. She wants
 
 **6.** She posts a Maths private lesson post.
  
+# Scenario 5 
+
+Alperen and Günkut are both students in Bogazici University, they are planning to organize a herbal tee tasting night.
+
+### Actions:
+
+**1.** Alperen logs in the platform.
+
+**2.** He enters the home page.
+
+**3.** He fills out necessary information about the event.
+
+**4.** He creates the event, names it "Herbal Tee Tasting Night".
+
+**5.** He invites their friends to the event.
+
+**6.** Günkut logs in the platform.
+
+**7.** He joins the event.
+
+**8.** He adds the comment "Looking forward to it!".
