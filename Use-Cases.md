@@ -34,7 +34,7 @@ New account is created and registered to the system.
 User
 
 **Goal:**
-To login to the system.
+To log in to the system.
 
 **Preconditions:**
 Being a user.
