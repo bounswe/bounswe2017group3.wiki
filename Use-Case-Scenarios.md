@@ -99,3 +99,15 @@ Alperen and Günkut are both students in Bogazici University, they are planning 
 **7.** He joins the event.
 
 **8.** He adds the comment "Looking forward to it!".
+
+# Scenario 6
+
+Ali wants to organize a public event, but realizes that he cannot host any more people that would want to join this event.
+
+#Actions
+
+**1.** He logs in.
+
+**2.** He enters the event page.
+
+**3.** He changes the privacy setting to "Private".
