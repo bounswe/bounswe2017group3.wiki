@@ -111,6 +111,3 @@ Ali wants to organize a public event, but realizes that he cannot host any more 
 **2.** He enters the event page.
 
 **3.** He changes the privacy setting to "Private".
-
-# Scenario 7
-
