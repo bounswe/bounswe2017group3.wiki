@@ -134,7 +134,7 @@
 ![my profile page - about - edit](https://cloud.githubusercontent.com/assets/9639399/23614704/937dfcb6-028c-11e7-85f6-f32992edd769.png)
 
 ## 46. My Profile Page - About - Followers
-![my profile page - about - followers_click](https://cloud.githubusercontent.com/assets/9639399/23614016/3c5abe80-028a-11e7-87b3-36d843e9a644.png)
+![my profile page - about - followers_click](https://github.com/MertKalaylioglu/Images/blob/master/My%20Profile%20Page%20-%20About%20-%20Followers_Click.png)
 
 ## 47. My Profile Page - Groups
 ![my profile page - groups](https://cloud.githubusercontent.com/assets/13895224/23610301/aaeb2fa2-027a-11e7-9d42-0cde5f874b05.png)
