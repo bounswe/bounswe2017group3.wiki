@@ -1,3 +1,5 @@
-![class diagram](https://cloud.githubusercontent.com/assets/13895224/23870124/13f8bd30-082e-11e7-8333-0d0a50ea2b0e.png)
+![class diagram][image-link]
 
-Bigger image: https://cloud.githubusercontent.com/assets/13895224/23870124/13f8bd30-082e-11e7-8333-0d0a50ea2b0e.png
+[Click here to see the bigger image.][image-link]
+
+[image-link]: https://cloud.githubusercontent.com/assets/13895224/23878774/0bb89266-0852-11e7-8620-1a39aad1bab3.png
