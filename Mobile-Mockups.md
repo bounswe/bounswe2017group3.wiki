@@ -5,10 +5,10 @@
 ![image](https://cloud.githubusercontent.com/assets/25687182/23643939/e496a7f4-0315-11e7-86d2-cafae62d80b9.png)
 
 ## 3. Main Page - User
-![image](https://cloud.githubusercontent.com/assets/25687182/23643944/e898600e-0315-11e7-8f95-6df42b907bd4.png)
+![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20(M).png)
 
 ## 4. Main Page - User - Create Content
-![image](https://cloud.githubusercontent.com/assets/25687182/23643958/f160ead0-0315-11e7-8a6f-4e524aa20e3c.png)
+![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Create%20Content%20(M).png)
 
 ## 5. Main Page - User - Create Content - Add Tag
 ![image](https://cloud.githubusercontent.com/assets/25687182/23643964/f5460f04-0315-11e7-9571-51e717e77031.png)
