@@ -5,7 +5,7 @@
 ![sign up](https://cloud.githubusercontent.com/assets/13895224/23610308/ab12f30c-027a-11e7-9d8f-3cbd23d623ee.png)
 
 ## 3. Main Page - User
-![main page - user](https://cloud.githubusercontent.com/assets/13895224/23610309/ab19d942-027a-11e7-8fdc-1edbde4392f5.png)
+![main page - user](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User.png)
 
 ## 4. Main Page - User - Create Content
 ![main page - user - create content](https://cloud.githubusercontent.com/assets/13895224/23611052/0b470300-027e-11e7-9dfd-3e73f7dc4ec0.png)
