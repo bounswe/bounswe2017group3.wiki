@@ -91,50 +91,47 @@
 ## 31. Moderator Page - Changed Template
 ![moderator page - changed template](https://cloud.githubusercontent.com/assets/9639399/23614018/3c650fb6-028a-11e7-8b1f-2e65d0a6f4cf.png)
 
-## 32. Forum Page
-![forum page](https://cloud.githubusercontent.com/assets/13895224/23610292/aac3f59a-027a-11e7-9223-9c2e1a56eea8.png)
-
-## 33. Event Page
+## 32. Event Page
 ![event page](https://cloud.githubusercontent.com/assets/13895224/23610293/aacaf25a-027a-11e7-9d34-bcc44420289f.png)
 
-## 34. Event Page - Joined
+## 33. Event Page - Joined
 ![event page - join_click](https://cloud.githubusercontent.com/assets/13895224/23610294/aacb2144-027a-11e7-8619-1d585557bfdf.png)
 
-## 35. Event Page - Added Comment
+## 34. Event Page - Added Comment
 ![event page - added comment](https://cloud.githubusercontent.com/assets/13895224/23610271/aa56310e-027a-11e7-9762-05786e961e8f.png)
 
-## 36. Event Page - Added Annotation
+## 35. Event Page - Added Annotation
 ![event page - added annotation](https://cloud.githubusercontent.com/assets/13895224/23610269/aa53c43c-027a-11e7-8a7a-18c75421b9d9.png)
 
-## 37. Profile Page - About
+## 36. Profile Page - About
 ![profile page - about](https://cloud.githubusercontent.com/assets/13895224/23610303/aaf63eec-027a-11e7-9dee-69bdcfcd3cec.png)
 
-## 38. Profile Page - Wall
+## 37. Profile Page - Wall
 ![profile page - wall](https://cloud.githubusercontent.com/assets/13895224/23610307/ab088890-027a-11e7-86cb-62932bc11310.png)
 
-## 39. Profile Page - Wall - Likes
+## 38. Profile Page - Wall - Likes
 ![profile page - wall - likes](https://cloud.githubusercontent.com/assets/13895224/23610302/aaf54578-027a-11e7-9387-436fe4b45989.png)
 
-## 40. Profile Page - Wall - Comments
+## 39. Profile Page - Wall - Comments
 ![profile page - wall - comments](https://cloud.githubusercontent.com/assets/13895224/23610304/aafe0848-027a-11e7-85be-705e26061254.png)
 
-## 41. Profile Page - Groups
+## 40. Profile Page - Groups
 ![profile page - groups](https://cloud.githubusercontent.com/assets/13895224/23610305/ab062dde-027a-11e7-8dbe-0a280ebb1f51.png)
 
-## 42. Profile Page - Events
+## 41. Profile Page - Events
 ![profile page - events](https://cloud.githubusercontent.com/assets/13895224/23610306/ab07c342-027a-11e7-9663-86180050cf01.png)
 
-## 43. My Profile Page - About
+## 42. My Profile Page - About
 ![my profile page - about](https://cloud.githubusercontent.com/assets/9639399/23614021/3c8a7f12-028a-11e7-878a-9805440cbabd.png)
 
-## 44. My Profile Page - About - Change Privacy
+## 43. My Profile Page - About - Change Privacy
 ![my profile page - about - change privacy](https://cloud.githubusercontent.com/assets/9639399/23614023/3c94d9bc-028a-11e7-90ea-52fae0f5fcc7.png)
 
-## 45. My Profile Page - About - Edit
+## 44. My Profile Page - About - Edit
 ![my profile page - about - edit](https://cloud.githubusercontent.com/assets/9639399/23614704/937dfcb6-028c-11e7-85f6-f32992edd769.png)
 
-## 46. My Profile Page - About - Followers
+## 45. My Profile Page - About - Followers
 ![my profile page - about - followers_click](https://github.com/MertKalaylioglu/Images/blob/master/My%20Profile%20Page%20-%20About%20-%20Followers_Click.png)
 
-## 47. My Profile Page - Groups
+## 46. My Profile Page - Groups
 ![my profile page - groups](https://cloud.githubusercontent.com/assets/13895224/23610301/aaeb2fa2-027a-11e7-9d42-0cde5f874b05.png)
