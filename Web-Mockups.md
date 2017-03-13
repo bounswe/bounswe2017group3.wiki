@@ -26,7 +26,7 @@
 ![create group - tag added](https://cloud.githubusercontent.com/assets/13895224/23610266/aa440042-027a-11e7-8ae8-436cb72e9156.png)
 
 ## 10. Main Page - User - Created Chess Group
-![main page - user - created chess group](https://cloud.githubusercontent.com/assets/13895224/23610285/aa9c3910-027a-11e7-8bf1-c03ca0dc1cfe.png)
+![main page - user - created chess group](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Created%20Chess%20Group.png)
 
 ## 11. Group Page
 ![group page](https://cloud.githubusercontent.com/assets/13895224/23610278/aa7c47e0-027a-11e7-9283-eb9cd6d27b39.png)
