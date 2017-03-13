@@ -11,13 +11,13 @@
 ![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Create%20Content%20(M).png)
 
 ## 5. Main Page - User - Create Content - Add Tag
-![image](https://cloud.githubusercontent.com/assets/25687182/23643964/f5460f04-0315-11e7-9571-51e717e77031.png)
+![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Create%20Content%20-%20Add%20Tag%20(M).png)
 
 ## 6. Main Page - User - Create Content - Select Where to Share
-![image](https://cloud.githubusercontent.com/assets/25687182/23643978/014ba1ce-0316-11e7-937f-8b6b2a534c52.png)
+![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Create%20Content%20-%20Select%20Where%20to%20Share%20(M).png)
 
 ## 7. Main Page - User - Created Chess Group
-![image](https://cloud.githubusercontent.com/assets/25687182/23643984/04b1d57c-0316-11e7-8b5e-a73c8e91e77f.png)
+![image](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User%20-%20Created%20Chess%20Group%20(M).png)
 
 ## 8. Create Group
 ![image](https://cloud.githubusercontent.com/assets/25687182/23643990/08fcf21a-0316-11e7-8f5a-4f81906db619.png)
