@@ -1,2 +1,6 @@
+# Introduction
+
+This page includes the sequence diagram of each one of our [use cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases). We tried to explain how the classes in [our class diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram) interact to accomplish those use cases. But there is one exception: Since our class diagram is actually the diagram of our backend API, the `User Interface` used in the diagrams below is actually not a class. It can be our web interface, Android application or iOS application. It will send a request -most probably an HTTP request- to our backend API and the classes there will take care of the rest. Also, we've omitted some parts of the actual system for simplicity; such as handling the request and redirecting it to the correct receiver (it's the job of the HTTP server), actual database operations (it's the job of the [DBMS](https://www.google.com/search?q=DBMS) and [ORM](https://www.google.com/search?q=ORM)) and details of the user interface (because it can vary heavily depending on which interface).
+
 ## Use Case 2 - Login
 ![login sequence](https://cloud.githubusercontent.com/assets/13895224/23866556/dc875e8a-0821-11e7-846f-cf088eba4b30.png)
