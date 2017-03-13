@@ -92,47 +92,44 @@
 ## 31. Moderator Page - Changed Template
 ![moderator page - changed template](https://cloud.githubusercontent.com/assets/25683353/23631579/9d3e01ac-02c7-11e7-9673-02ee9965f508.png)
 
-## 32. Forum Page
-![image](https://cloud.githubusercontent.com/assets/25687182/23644066/672fdb22-0316-11e7-98ce-2795f7180978.png)
-
-## 33. Event Page
+## 32. Event Page
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644069/6a7391ca-0316-11e7-81b2-36f0438a2c36.png)
 
-## 34. Event Page - Join:Click
+## 33. Event Page - Join:Click
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644071/6d962642-0316-11e7-9c0c-e5142505c5d7.png)
 
-## 35. Event Page - Added Comment
+## 34. Event Page - Added Comment
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644077/7020f810-0316-11e7-9491-746fbf42d3d0.png)
 
-## 36. Event Page - Added Annotation
+## 35. Event Page - Added Annotation
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644078/7356d1b2-0316-11e7-890d-31edbb1f5122.png)
 
-## 37. Profile Page - About
+## 36. Profile Page - About
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644083/7659626c-0316-11e7-8895-0d063c3a7ebd.png)
 
-## 38. Profile Page - Wall
+## 37. Profile Page - Wall
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644085/7970718e-0316-11e7-820a-4c826096a0af.png)
 
-## 39. Profile Page - Wall - Likes
+## 38. Profile Page - Wall - Likes
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644087/7ca9fa64-0316-11e7-9d66-f3f06a0dc0c0.png)
 
-## 40. Profile Page - Wall - Comments
+## 39. Profile Page - Wall - Comments
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644094/8082a41a-0316-11e7-950c-87646a68eec6.png)
 
-## 41. Profile Page - Groups
+## 40. Profile Page - Groups
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644096/84094620-0316-11e7-858e-f16e967369ed.png)
 
-## 42. Profile Page - Events
+## 41. Profile Page - Events
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644097/876d5f18-0316-11e7-9f34-b8023737cef2.png)
 
-## 43. My Profile Page - About
+## 42. My Profile Page - About
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644098/8a68b3de-0316-11e7-960b-0501f8e2d866.png)
 
-## 44. My Profile Page - About - Edit
+## 43. My Profile Page - About - Edit
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644100/8dc8ad4a-0316-11e7-8de3-34b04fe703d3.png)
 
-## 45. My Profile Page - Followers:Click
+## 44. My Profile Page - Followers:Click
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644104/90ed20d2-0316-11e7-92af-5638df9b2c54.png)
 
-## 46. My Profile Page - Groups
+## 45. My Profile Page - Groups
 ![image](https://cloud.githubusercontent.com/assets/25687182/23644112/95d3639a-0316-11e7-812b-7fdeb78323ec.png)
