@@ -4,3 +4,6 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 
 ## Use Case 2 - Login
 ![login sequence](https://cloud.githubusercontent.com/assets/13895224/23871629/e8a76bc6-0833-11e7-9f08-330ade017ec8.png)
+
+## Use Case 9 - Adding Tag
+![tag sequence](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWRkaW5nIFRhZyBTZXF1ZW5jZQoKVXNlci0-VXNlciBJbnRlcmZhY2U6IGNsaWNrIG9uIHRoZSAiYWRkIHRhZyIgYnV0dG9uAC8FACQKLT4ic3lzdGVtOiBTAAMFIjogY2FuQWRkVGFnKHRhcmdldDpUYWdnYWJsZSkKAB0QLT4rAC4SYWN0aXZhdGUgUGVybWlzc2lvbgAmEwBlE2hlY2sgaWYgdXNlciBpcyBwZXJtaXR0ZWQKCmFsdAARBmhhABEHAFIGICAgIACBAxIAggIQABAqAIE0GjxUYWc-AGsFAIIyEFVzZXIAXQdpcyByZWRpcmVjdGVkIHRvAIJ0C3dpbmRvdwA4CQCBDhdhZGRzIHRhZyAAVRUAglkUAIMiCGc6VGFnKQCBaidzdWNjZXNzAIE0G3RhZyBpcyBhZGRlZAplbHNlAIMQBmRvZXNuJ3QgaGF2ZQCCUTcAJxwAgkUWc2hvdyBlcnJvciBtZXNzYWdl&s=default)
