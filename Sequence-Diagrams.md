@@ -8,6 +8,9 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ## Use Case 3 - Create an Event 
 ![create an event sequence](https://cloud.githubusercontent.com/assets/25683353/23874625/07c6fc64-083f-11e7-8905-1905a957eb66.png)
 
+## Use Case 5 - Search an Item
+![search an item sequence](https://cloud.githubusercontent.com/assets/25671417/23879658/21eb221a-0857-11e7-951b-c23511506920.png)
+
 ## Use Case 6 - Creating Content
 ![content creation sequence](https://cloud.githubusercontent.com/assets/25687182/23875554/efbc3f74-084a-11e7-89da-86134a7de782.png)
 
