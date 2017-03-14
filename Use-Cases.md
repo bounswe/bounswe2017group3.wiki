@@ -28,7 +28,7 @@ none
 
 New account is created and registered to the system.
 
-##Use Case 2
+## Use Case 2
 
 **Actor:**
 User
@@ -51,7 +51,7 @@ Being a user.
 
 If username and password are correct, user logs in and is redirected to their home page. Otherwise, user is redirected back to login page and receives a warning message "Username or password is not valid.".
 
-##Use Case 3
+## Use Case 3
 
 **Actor:**
 User
@@ -78,7 +78,7 @@ The system creates this new event. If user doesn't choose a moderator, the syste
 
 If the privacy options of the event is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
 
-##Use Case 4
+## Use Case 4
 
 **Actor:**
 User
@@ -105,7 +105,7 @@ The system creates this new group. If user doesn't choose a moderator, system ap
 
 If the privacy options of the event is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
 
-##Use Case 5 
+## Use Case 5 
 
 **Actor:**
 User or Guest
@@ -134,7 +134,7 @@ None
 
 If user makes an advanced search, the system shows the filtered results. Keyword is added to the users search history. If guest makes a search, the system shows the results.
 
-##Use Case 6 
+## Use Case 6 
 
 **Actor:**
 User
@@ -159,7 +159,7 @@ Being a member of a group or an event
 
 The post will be shared on the wall of the group/event.
 
-##Use Case 7
+## Use Case 7
 
 **Actor:**
 User
@@ -182,7 +182,7 @@ Owner of a text/image content
 
 The post will have an annotation, and that will enhance the user experience.
 
-##Use Case 8
+## Use Case 8
 
 **Actor:**
 User/Moderator
@@ -209,7 +209,7 @@ If the privacy options of the any user information is set to public, then it can
 
 If the privacy options of the group/event is set to public, then it can be seen by guests. Otherwise, it can be seen only by members.
 
-##Use Case 9
+## Use Case 9
 
 **Actor:**
 User
