@@ -2,4 +2,4 @@
 
 [Click here to see the bigger image.][image-link]
 
-[image-link]: https://cloud.githubusercontent.com/assets/13895224/23896382/e4498b3a-08b1-11e7-87f6-d81ebc705696.png
+[image-link]: https://cloud.githubusercontent.com/assets/13895224/23897858/6eae1ec6-08b7-11e7-8a71-95bbc75ffb92.png
