@@ -14,8 +14,11 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ## Use Case 6 - Creating Content
 ![content creation sequence](https://cloud.githubusercontent.com/assets/25687182/23875554/efbc3f74-084a-11e7-89da-86134a7de782.png)
 
-## Use Case 8 - Change Group Privacy Setting
+## Use Case 8.1 - Change Group Privacy Setting
 ![change group privacy setting sequence](https://cloud.githubusercontent.com/assets/25799137/23879227/d3f6dfda-085c-11e7-80d1-ef4399fa780a.png)
+
+## Use Case 8.2 - Change User Privacy Setting
+![change user privacy settings](https://cloud.githubusercontent.com/assets/25799137/23880545/5c7d8202-0865-11e7-90cf-8aed2b2dd1c1.png)
 
 ## Use Case 9 - Adding Tag
 ![tag sequence](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWRkaW5nIFRhZyBTZXF1ZW5jZQoKVXNlci0-K1VzZXIgSW50ZXJmYWNlOiBjbGljayBvbiB0aGUgImFkZCB0YWciIGJ1dHRvbgAwBQAkCi0-InN5c3RlbTogUwADBSI6IGNhbkFkZFRhZyh0YXJnZXQ6VGFnZ2FibGUpCgAdEC0-KwAuEmdldFVzZXJCeUlEKGlkOiBVVUlEABQnY3JlYXRlIABpCABdEwCBER4AgSIGOgA4CSkgAB0maGVjayBpZiB1c2VyIGlzIHBlcm1pdHRlZAoKYWx0ABEGaGEAEQdzc2lvbgogICAgAIF9EgCCfBAAECoAgXEcAGgFAIMpEFVzZXIAWgdpcyByZWRpcmVjdGVkIHRvAINrC3dpbmRvdwA4CQCBCxdhZGRzIHRhZyAAVRUAg1ETYQCCaQk6VGFnKQCBZycAgS0ldGFnIGlzIGFkZGVkCmVsc2UAgxAGZG9lc24ndCBoYXZlAIJRNwAnHACCSBZzaG93IGVycm9yIG1lc3NhZ2U&s=default)
