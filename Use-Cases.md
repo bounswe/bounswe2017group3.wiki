@@ -1,8 +1,8 @@
-#Use Case Diagram
+# Use Case Diagram
 ![](https://cloud.githubusercontent.com/assets/9639399/23895039/0966e728-08ad-11e7-8aea-0e4ea049fc7a.png)
 
-#Use Cases
-##Use Case 1
+# Use Cases
+## Use Case 1
 
 **Actor:** Guest 
 
