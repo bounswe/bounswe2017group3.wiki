@@ -7,7 +7,7 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ![registration sequence](https://cloud.githubusercontent.com/assets/9717121/23880809/c65b21fe-085e-11e7-86af-d6d35ca946a3.png)
 
 ## Use Case 2 - Login
-![login sequence](https://cloud.githubusercontent.com/assets/13895224/23871629/e8a76bc6-0833-11e7-9f08-330ade017ec8.png)
+![login sequence](https://cloud.githubusercontent.com/assets/13895224/23899636/a11a76d2-08be-11e7-9ff3-1ee672a45817.png)
 
 ## Use Case 3 - Create an Event 
 ![create an event sequence](https://cloud.githubusercontent.com/assets/25683353/23874625/07c6fc64-083f-11e7-8905-1905a957eb66.png)
