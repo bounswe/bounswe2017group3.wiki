@@ -10,8 +10,7 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ![login sequence](https://cloud.githubusercontent.com/assets/13895224/23899636/a11a76d2-08be-11e7-9ff3-1ee672a45817.png)
 
 ## Use Case 3 - Create an Event 
-![create an event sequence](https://cloud.githubusercontent.com/assets/25683353/23874625/07c6fc64-083f-11e7-8905-1905a957eb66.png)
-
+![create an event sequence](https://cloud.githubusercontent.com/assets/25683353/24070485/14228164-0bc7-11e7-9b9f-bb9ac03701d8.png)
 ## Use Case 4 - Create a Group
 ![](https://cloud.githubusercontent.com/assets/9639399/23903383/10dfafec-08cd-11e7-8b75-c8f2ab2fbe5e.png)
 ## Use Case 5 - Search an Item
