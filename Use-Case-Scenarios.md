@@ -62,7 +62,7 @@ Ekin is interested in go pro. She enjoys watching go pro videos or sharing her o
 
 # Scenario 4
 
-Zeynep is an MIS student who wants to give private lesson about Maths. She wants to find someone who is searching a private lesson about Maths.
+Zeynep is an MIS student who wants to give a private lesson about Maths. She wants to find someone who is searching a private lesson about Maths.
 
 ### Actions:
 
@@ -80,7 +80,7 @@ Zeynep is an MIS student who wants to give private lesson about Maths. She wants
  
 # Scenario 5 
 
-Alperen and Günkut are both students in Bogazici University, they are planning to organize a herbal tee tasting night.
+Alperen and Günkut are both students in Bogazici University, they are planning to organize a herbal tea tasting night.
 
 ### Actions:
 
@@ -90,7 +90,7 @@ Alperen and Günkut are both students in Bogazici University, they are planning 
 
 **3.** He fills out necessary information about the event.
 
-**4.** He creates the event, names it "Herbal Tee Tasting Night".
+**4.** He creates the event, names it "Herbal Tea Tasting Night".
 
 **5.** He invites their friends to the event.
 
@@ -102,12 +102,12 @@ Alperen and Günkut are both students in Bogazici University, they are planning 
 
 # Scenario 6
 
-Ali wants to organize a public event, but realizes that he cannot host any more people that would want to join this event.
+Ali wants to throw a party at his house and he creates a public event in the platform. The event becomes very popular, and he realizes that he cannot host any more people that would want to join.
 
-#Actions
+### Actions
 
 **1.** He logs in.
 
-**2.** He enters the event page.
+**2.** He enters his event page.
 
 **3.** He changes the privacy setting to "Private".
