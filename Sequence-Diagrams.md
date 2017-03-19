@@ -4,7 +4,7 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 
 
 ## Use Case 1 - Registration
-![registration sequence](https://cloud.githubusercontent.com/assets/9717121/23880809/c65b21fe-085e-11e7-86af-d6d35ca946a3.png)
+![registration sequence](https://cloud.githubusercontent.com/assets/9717121/24082598/e626bd38-0cd0-11e7-9785-06e06dcf263f.png)
 
 ## Use Case 2 - Login
 ![login sequence](https://cloud.githubusercontent.com/assets/13895224/23899636/a11a76d2-08be-11e7-9ff3-1ee672a45817.png)
