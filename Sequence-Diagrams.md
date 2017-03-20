@@ -11,10 +11,12 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 
 ## Use Case 3 - Create an Event 
 ![create an event sequence](https://cloud.githubusercontent.com/assets/25683353/24070485/14228164-0bc7-11e7-9b9f-bb9ac03701d8.png)
+
 ## Use Case 4 - Create a Group
 ![](https://cloud.githubusercontent.com/assets/9639399/23903383/10dfafec-08cd-11e7-8b75-c8f2ab2fbe5e.png)
+
 ## Use Case 5 - Search an Item
-![search an item sequence](https://cloud.githubusercontent.com/assets/25671417/23879658/21eb221a-0857-11e7-951b-c23511506920.png)
+![search an item sequence](https://cloud.githubusercontent.com/assets/25671417/24123873/069872ce-0dca-11e7-930f-088edf696101.png)
 
 ## Use Case 6 - Creating Content
 ![content creation sequence 2](https://cloud.githubusercontent.com/assets/25687182/24118860/5a22b2c4-0dc0-11e7-8360-6cd3f89972ae.png)
