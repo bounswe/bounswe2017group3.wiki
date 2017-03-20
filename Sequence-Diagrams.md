@@ -17,7 +17,7 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ![search an item sequence](https://cloud.githubusercontent.com/assets/25671417/23879658/21eb221a-0857-11e7-951b-c23511506920.png)
 
 ## Use Case 6 - Creating Content
-![content creation sequence](https://cloud.githubusercontent.com/assets/25687182/23875554/efbc3f74-084a-11e7-89da-86134a7de782.png)
+![content creation sequence 2](https://cloud.githubusercontent.com/assets/25687182/24118860/5a22b2c4-0dc0-11e7-8360-6cd3f89972ae.png)
 
 ## Use Case 8.1 - Change Group Privacy Setting
 ![change group privacy setting sequence](https://cloud.githubusercontent.com/assets/25799137/23879227/d3f6dfda-085c-11e7-80d1-ef4399fa780a.png)
