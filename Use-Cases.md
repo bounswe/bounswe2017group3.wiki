@@ -248,7 +248,9 @@ User should be a member/attendee of the related group/event.
 **Steps:**
 
 **1.** To send invitation, user should click on the "Invite" button, on the group/event page.
+
 **2.** User is directed to "Invite" window and can choose other users who permit to take invitation.
+
 **3.** User click "Send Invitation" button to send invitation to the chosen users.
 
 **Postconditions:**
