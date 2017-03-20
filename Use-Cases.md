@@ -233,3 +233,24 @@ User shall log in.
 New group/event is created with tags.
 
 Content is shared with tags.
+
+## Use Case 10
+
+**Actor:**
+User
+
+**Goal:**
+To send invitations to a group/event
+
+**Precondition:**
+User should be a member/attendee of the related group/event.
+
+**Steps:**
+
+**1.** To send invitation, user should click on the "Invite" button, on the group/event page.
+**2.** User is directed to "Invite" window and can choose other users who permit to take invitation.
+**3.** User click "Send Invitation" button to send invitation to the chosen users.
+
+**Postconditions:**
+
+New users will be invited to the event/group and they will be notified about the situation.
