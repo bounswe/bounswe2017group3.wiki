@@ -256,3 +256,24 @@ User should be a member/attendee of the related group/event.
 **Postconditions:**
 
 New users will be invited to the event/group and they will be notified about the situation.
+
+## Use Case 11
+
+**Actor:**
+User
+
+**Goal:**
+To remove an entity (the content/event/group/tags/annotations)
+
+**Precondition:**
+User should be the creator of the related entity.
+
+**Steps:**
+
+**1.** To remove the related entity, user should click "Close 'Entity'" button located on the setting part of the entity.
+
+**2.** An email verification will be send, and if user verifies it, the entity will be closed but not deleted.
+
+**Postconditions:**
+
+The related entity will be closed, noone can interact with the closed entity. The functionality of the entity will be terminated.
