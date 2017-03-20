@@ -22,11 +22,11 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ## Use Case 7 - Annotation of the Content
 ![annotation sequence](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQW5ub3RhdGlvbiBTZXF1ZW5jZQoKVXNlci0-VXNlcjogY2xpY2sgb24gdGhlIGFkZCBhACgKYnV0dG9uACgHK1Bvc3QgU2VydmljZTogYWRkAFIKKHVzZXJJRDpVVUlELHZhbHVlczpNYXA8U3RyaW5nLE9iamVjdD4pCgA3DC0-AEMOY2hlY2sgaWYgaW5wdXQgc3ludGF4IGlzIHZhbGlkCmFsdAAEBgAaBgogICAgAEINLT4AgWIKOjw8Y3JlYXRlPj4AFxI-K0RhdGFiYXNlOiAAIAYAgWgMcmVjb3JkAFoFAB8ILS0-LQCBbw5zdWNjZXNzAHEUAIJQBgAaByAKZWxzZSBpbgCBGx8tAIMGBgAbDSBlcnJvcgCBYwUKCgoKCgoKCgo&s=default)
 
-## Use Case 8.1 - Change Group Privacy Setting
-![change group privacy setting sequence](https://cloud.githubusercontent.com/assets/25799137/23879227/d3f6dfda-085c-11e7-80d1-ef4399fa780a.png)
+## Use Case 8.1 - Changing Group Privacy Setting
+![change group privacy settings](https://cloud.githubusercontent.com/assets/25799137/24123221/b5d89656-0dcf-11e7-82b8-7fe4e7c786b9.png)
 
-## Use Case 8.2 - Change User Privacy Setting
-![change user privacy settings](https://cloud.githubusercontent.com/assets/25799137/23880545/5c7d8202-0865-11e7-90cf-8aed2b2dd1c1.png)
+## Use Case 8.2 - Changing User Privacy Setting
+![change user privacy setting](https://cloud.githubusercontent.com/assets/25799137/24123295/f70c68d2-0dcf-11e7-9754-9f106ec767a9.png)
 
 ## Use Case 9 - Adding Tag
 ![tag sequence](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQWRkaW5nIFRhZyBTZXF1ZW5jZQoKVXNlci0-K1VzZXIgSW50ZXJmYWNlOiBjbGljayBvbiB0aGUgImFkZCB0YWciIGJ1dHRvbgAwBQAkCi0-InN5c3RlbTogUwADBSI6IGNhbkFkZFRhZyh0YXJnZXQ6VGFnZ2FibGUpCgAdEC0-KwAuEmdldFVzZXJCeUlEKGlkOiBVVUlEABQnY3JlYXRlIABpCABdEwCBER4AgSIGOgA4CSkgAB0maGVjayBpZiB1c2VyIGlzIHBlcm1pdHRlZAoKYWx0ABEGaGEAEQdzc2lvbgogICAgAIF9EgCCfBAAECoAgXEcAGgFAIMpEFVzZXIAWgdpcyByZWRpcmVjdGVkIHRvAINrC3dpbmRvdwA4CQCBCxdhZGRzIHRhZyAAVRUAg1ETYQCCaQk6VGFnKQCBZycAgS0ldGFnIGlzIGFkZGVkCmVsc2UAgxAGZG9lc24ndCBoYXZlAIJRNwAnHACCSBZzaG93IGVycm9yIG1lc3NhZ2U&s=default)
