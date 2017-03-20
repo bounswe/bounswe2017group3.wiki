@@ -277,3 +277,28 @@ User should be the creator of the related entity.
 **Postconditions:**
 
 The related entity will be closed, noone can interact with the closed entity. The functionality of the entity will be terminated.
+
+## Use Case 12
+
+**Actor:**
+Moderator
+
+**Goal:**
+To ban a user.
+
+**Precondition:**
+Actor should be a moderator with the privilage to ban a user. Also, user should violate the terms&condition of the site and the punishment for the violation should be the permanent ban.
+
+**Steps:**
+
+**1.** To ban a user, moderator clicks the "Ban 'username'" button.
+
+**2.** Moderator is directed to "Ban" window and should include an attachment/post to explain the reason for the ban.
+
+**3.** Moderator clicks the "Ban 'username'" button. 
+
+**4.** The decision will be further checked by a bunch of random moderators and if the majority of the moderators approves the decision, user will be banned from the site.
+
+**Postconditions:**
+
+The related user will be banned from the site. 
