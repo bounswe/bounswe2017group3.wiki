@@ -19,7 +19,7 @@ This page includes the sequence diagram of each one of our [use cases](https://g
 ![search an item sequence](https://cloud.githubusercontent.com/assets/25671417/24123873/069872ce-0dca-11e7-930f-088edf696101.png)
 
 ## Use Case 6 - Creating Content
-![content creation sequence 2](https://cloud.githubusercontent.com/assets/25687182/24118860/5a22b2c4-0dc0-11e7-8360-6cd3f89972ae.png)
+![content creation sequence 4](https://cloud.githubusercontent.com/assets/25687182/24631938/fb505a7e-18ca-11e7-8035-171a150918cb.png)
 
 ## Use Case 7 - Annotation of the Content
 ![annotation sequence](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQW5ub3RhdGlvbiBTZXF1ZW5jZQoKVXNlci0-VXNlcjogY2xpY2sgb24gdGhlIGFkZCBhACgKYnV0dG9uACgHK1Bvc3QgU2VydmljZTogYWRkAFIKKHVzZXJJRDpVVUlELHZhbHVlczpNYXA8U3RyaW5nLE9iamVjdD4pCgA3DC0-AEMOY2hlY2sgaWYgaW5wdXQgc3ludGF4IGlzIHZhbGlkCmFsdAAEBgAaBgogICAgAEINLT4AgWIKOjw8Y3JlYXRlPj4AFxI-K0RhdGFiYXNlOiAAIAYAgWgMcmVjb3JkAFoFAB8ILS0-LQCBbw5zdWNjZXNzAHEUAIJQBgAaByAKZWxzZSBpbgCBGx8tAIMGBgAbDSBlcnJvcgCBYwUKCgoKCgoKCgo&s=default)
