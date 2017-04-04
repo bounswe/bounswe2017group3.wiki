@@ -26,6 +26,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
+- [Project Plan](https://github.com/bounswe/bounswe2017group3/wiki/Project-Plan)
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
