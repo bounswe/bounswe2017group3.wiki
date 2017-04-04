@@ -23,6 +23,7 @@
 
 # Planning
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
+- [Project Plan](https://github.com/bounswe/bounswe2017group3/wiki/Project-Plan)
 
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
