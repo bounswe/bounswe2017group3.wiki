@@ -1,10 +1,12 @@
 # Project Plan
-![project plan group3_2_v2-1](https://cloud.githubusercontent.com/assets/13895224/24647383/5ad59b0a-1928-11e7-8e66-179396d46676.png)
-![project plan group3_2_v2-2](https://cloud.githubusercontent.com/assets/13895224/24647384/5af15246-1928-11e7-90cb-424f5af3f434.png)
 
 
 This is the pdf of the project plan:
 [projectPlan2.pdf](https://github.com/bounswe/bounswe2017group3/files/906186/projectPlan2.pdf)
+
+![project plan group3_2_v2-1](https://cloud.githubusercontent.com/assets/13895224/24647383/5ad59b0a-1928-11e7-8e66-179396d46676.png)
+![project plan group3_2_v2-2](https://cloud.githubusercontent.com/assets/13895224/24647384/5af15246-1928-11e7-90cb-424f5af3f434.png)
+
 
 # Gantt Chart
 
