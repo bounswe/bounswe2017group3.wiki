@@ -42,3 +42,4 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Meeting 5](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-5)
 - [Meeting 6](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-6-17.03.2017)
 - [Meeting 7](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-7-24.03.2017)
+- [Meeting 8](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-8)
