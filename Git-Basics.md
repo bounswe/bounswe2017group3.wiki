@@ -8,12 +8,12 @@ Version control is a system that records changes to a file or set of files over 
 # Git
 Git is a distributed version control system that supports non-linear distributed workflows. It is an open-source project started by Linus Torvalds, the famous creator of the Linux operating system kernel. It was created for the development of the Linux kernel, with other kernel developers contributing to its initial development. Now it became a huge system that is used by millions of people.
 
-## Setup
+## Setup
 - [Download git for macOS](http://git-scm.com/download/mac). If you have [Brew](http://brew.sh/), you can also install Git with `brew install git`.
 - [Download git for Windows](http://msysgit.github.io/).
 - [Download git for Linux](http://git-scm.com/book/en/Getting-Started-Installing-Git).
 
-## Create a Repository
+## Create a Repository
 Create a new directory, open it and run the command `git init`. It'll create an empty git repository.
 
 ## Checkout a Repository
@@ -34,7 +34,7 @@ The second one is the `Index` which acts as a staging area and finally the `HEAD
 
 ![Git workflow](http://rogerdudler.github.io/git-guide/img/trees.png)
 
-## Add & Commit
+## Add & Commit
 If you want to add a file to your repository (to **Index**), run
 ```
 git add <FILE_NAME>
@@ -51,7 +51,7 @@ git commit -m "Commit message"
 
 Now the file is committed to the **HEAD**, but not in your remote repository yet.
 
-## Pushing Changes
+## Pushing Changes
 Your changes are now in the **HEAD** of your local working copy. To send those changes to your remote repository, execute
 ```
 git push origin master
@@ -64,7 +64,7 @@ git remote add origin <SERVER>
 ```
 Now you are able to push your changes to the selected remote server.
 
-## Branching
+## Branching
 Branches are used to develop features isolated from each other. The *master* branch is the "default" branch when you create a repository. Use other branches for development and merge them back to the master branch upon completion.
 
 ![Branching in Git](http://rogerdudler.github.io/git-guide/img/branches.png)
@@ -88,7 +88,7 @@ A branch is not available to others unless you push the branch to your remote re
 git push origin <YOUR_BRANCH_NAME>
 ```
 
-### Update & Merge
+### Update & Merge
 To update your local repository to the newest commit in remote server, execute
 ```
 git pull
@@ -110,7 +110,7 @@ Before merging changes, you can also preview them by using
 git diff <SOURCE_BRANCH> <TARGET_BRANCH>
 ```
 
-## Log
+## Log
 In its simplest form, you can look at the repository history using `git log`.
 
 You can add a lot of parameters to make the log look like what you want.
@@ -120,7 +120,7 @@ You can add a lot of parameters to make the log look like what you want.
 - See only which files have changed: `git log --name-status`
 - For more, see: `git log --help`
 
-## Replace Local Changes
+## Replace Local Changes
 In case you did something wrong, to replace your changes with the last content in **HEAD**, run
 ```
 git checkout -- <FILE_NAME>
@@ -136,7 +136,7 @@ git fetch origin
 git reset --hard origin/master
 ```
 
-## Tagging
+## Tagging
 It's recommended to create tags for software releases. You can create a new tag named 1.0.0 by executing
 ```
 git tag 1.0.0 1b2e1d63ff
