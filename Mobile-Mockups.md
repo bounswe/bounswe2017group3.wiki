@@ -47,8 +47,8 @@
 ![event page - creator view](https://cloud.githubusercontent.com/assets/25683353/23631217/74184bee-02c6-11e7-83de-51f9479acfc1.png)
 
 ## 17. Event Page - Creator View - Change Privacy
-![event page - creator view - change privacy]
-(https://cloud.githubusercontent.com/assets/25683353/23631371/e9808f40-02c6-11e7-9053-3235ed4a0c09.png)
+
+![event page - creator view - change privacy](https://cloud.githubusercontent.com/assets/25683353/23631371/e9808f40-02c6-11e7-9053-3235ed4a0c09.png)
 
 ## 18. Group Page - Seminar Event Added
 ![group page - seminar event added](https://cloud.githubusercontent.com/assets/25683353/23631418/18ae020c-02c7-11e7-86bc-00849cd689fa.png)
