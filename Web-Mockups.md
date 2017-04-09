@@ -7,13 +7,16 @@
 ## 3. Main Page - User
 ![main page - user](https://github.com/MertKalaylioglu/Images/blob/master/Main%20Page%20-%20User.png)
 
-## 4. Main Page - User - Create Content
+## 4. Main Page - User - Create Content
+
 ![main page - user - create content](https://cloud.githubusercontent.com/assets/13895224/23611052/0b470300-027e-11e7-9dfd-3e73f7dc4ec0.png)
 
-## 5. Main Page - User - Create Content - Select Where to Share
+## 5. Main Page - User - Create Content - Select Where to Share
+
 ![main page - user - create content - select where to share](https://cloud.githubusercontent.com/assets/13895224/23611051/0b462584-027e-11e7-855e-342d00cfa77f.png)
 
-## 6. Main Page - User - Create Content - Add Tag
+## 6. Main Page - User - Create Content - Add Tag
+
 ![main page - user - create content - add tag](https://cloud.githubusercontent.com/assets/13895224/23611056/10675a38-027e-11e7-9fec-f712c32dd76d.png)
 
 ## 7. Create Group
@@ -22,7 +25,7 @@
 ## 8. Create Group - Add Tags
 ![create group - tag](https://cloud.githubusercontent.com/assets/13895224/23610267/aa45ef38-027a-11e7-862a-8407972549d8.png)
 
-## 9. Create Group - Added Tag
+## 9. Create Group - Added Tag
 ![create group - tag added](https://cloud.githubusercontent.com/assets/13895224/23610266/aa440042-027a-11e7-8ae8-436cb72e9156.png)
 
 ## 10. Main Page - User - Created Chess Group
