@@ -76,7 +76,7 @@ User shall log in.
 
 The system creates this new event. If user doesn't choose a moderator, the system appoints creator of the event as the moderator.
 
-If the privacy options of the event is set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
+If the privacy options of the event are set to public, then it can be seen by guests. Otherwise, it can be seen only by users.
 
 ## Use Case 4
 
@@ -284,10 +284,10 @@ The related entity will be closed, noone can interact with the closed entity. Th
 Moderator
 
 **Goal:**
-To ban a user.
+To ban a user from group.
 
 **Precondition:**
-Actor should be a moderator with the privilage to ban a user. Also, user should violate the terms&condition of the site and the punishment for the violation should be the permanent ban.
+Actor should be a moderator with the privilege to ban a user. Also, the user should violate the rules of the group.
 
 **Steps:**
 
@@ -297,8 +297,7 @@ Actor should be a moderator with the privilage to ban a user. Also, user should 
 
 **3.** Moderator clicks the "Ban 'username'" button. 
 
-**4.** The decision will be further checked by a bunch of random moderators and if the majority of the moderators approves the decision, user will be banned from the site.
 
 **Postconditions:**
 
-The related user will be banned from the site. 
+The related user will be banned from the group. 
