@@ -38,3 +38,35 @@ BM Student Lounge
 # Meeting Part 2
 
 Second meeting of this week will be on 10.04.2017 at 1 pm.
+
+## Before Meeting
+- We chose programming language as Java for API from poll. 
+- Inspected API tools.   
+
+## Meeting Details
+
+### Date & Time
+10.04.2017 13.00-14.00
+
+### Location
+BM Student Lounge
+
+### Attendees
+- Mehmet Hakan Kurtoğlu
+- Burak Tomruk
+- Gökçe Uludoğan
+- Onur Orhan
+
+### Agenda
+- Inspected, discussed and tried some API tools.
+- Created Milestone-2 on Github.
+- Inspected Milestone-1's deliverables.
+
+### Decisions
+
+- We determined the API tool for Java which is Spring Framework.
+- We decided to implement UserService for API homework.
+
+| Assignment    | Assignee      | Deadline  |
+| ------------- |-------------| ----- |
+| Implementation of API  | Everyone | 21.04.2017 23:59 |
