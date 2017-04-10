@@ -1,6 +1,6 @@
 # Introduction
 
-This page includes the sequence diagram of each one of our [use cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases), and we tried to explain how the classes in [our class diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram) interact to accomplish those. There are 2 things to consider while looking at these diagrams:
+This page includes the sequence diagrams of our [use cases](https://github.com/bounswe/bounswe2017group3/wiki/Use-Cases), and we tried to explain how the classes in [our class diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram) interact to accomplish those. There are 2 things to consider while looking at these diagrams:
 1. `User` in the below diagrams sends a request -most probably an HTTP request- to our backend API through one of our user interfaces (Android or Web) and the classes there takes care of the rest.
 2. We've omitted some parts of the actual system for simplicity; such as handling the request and redirecting it to the correct receiver (it's the job of the HTTP server), actual database operations (it's the job of the [DBMS](https://www.google.com/search?q=DBMS) and [ORM](https://www.google.com/search?q=ORM)) and details of the user interface (because it can vary heavily depending on which interface).
 
