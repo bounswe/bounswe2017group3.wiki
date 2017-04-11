@@ -12,11 +12,11 @@ This page contains the requirements of our test application, which is an event l
 
 #### 1.1.2 Contribution
 
-- **1.1.2.1** Users shall be able to create events with a POST request to `/event/` endpoint that contains the event information in the request body.
-- **1.1.2.2** Users shall be able to retrieve all events with a GET request to `/event/` endpoint.
-- **1.1.2.3** Users shall be able to retrieve a specific event with a GET request to `/event/:eventID` endpoint.
-- **1.1.2.4** Users shall be able to delete their events with a DELETE request to `/event/:eventID` endpoint.
-- **1.1.2.5** Users shall be able to update their events with a PUT request to `/event/:eventID` endpoint that contains the new event information in the request body.
+- **1.1.2.1** Users shall be able to create events with a `POST` request to `/event/` endpoint that contains the event information in the request body.
+- **1.1.2.2** Users shall be able to retrieve all events with a `GET` request to `/event/` endpoint.
+- **1.1.2.3** Users shall be able to retrieve a specific event with a `GET` request to `/event/:eventID` endpoint.
+- **1.1.2.4** Users shall be able to delete their events with a `DELETE` request to `/event/:eventID` endpoint.
+- **1.1.2.5** Users shall be able to update their events with a `PUT` request to `/event/:eventID` endpoint that contains the new event information in the request body.
 
 ### 1.2 System Requirements
 
