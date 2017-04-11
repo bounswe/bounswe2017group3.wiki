@@ -35,6 +35,9 @@
 - [Meeting 7](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-7-24.03.2017)
 - [Meeting 8](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-8)
 
+# Specifications
+- [Creating an Issue](https://github.com/bounswe/bounswe2017group3/wiki/Creating-an-Issue)
+
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
 - [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
