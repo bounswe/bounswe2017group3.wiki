@@ -25,6 +25,15 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2017group3/wiki/Communication-Plan)
 - [Project Plan](https://github.com/bounswe/bounswe2017group3/wiki/Project-Plan)
 
+# Specifications
+- [Creating an Issue](https://github.com/bounswe/bounswe2017group3/wiki/Creating-an-Issue)
+
+# Researches
+- [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
+- [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
+- [Issue System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
+- [Pull Request System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Pull-Request-System-in-GitHub)
+
 # Meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-1-10.02.2017)
 - [Meeting 2](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-2-17.02.2017)
@@ -34,12 +43,3 @@
 - [Meeting 6](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-6-17.03.2017)
 - [Meeting 7](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-7-24.03.2017)
 - [Meeting 8](https://github.com/bounswe/bounswe2017group3/wiki/Meeting-8)
-
-# Specifications
-- [Creating an Issue](https://github.com/bounswe/bounswe2017group3/wiki/Creating-an-Issue)
-
-# Researches
-- [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
-- [Git Basics](https://github.com/bounswe/bounswe2017group3/wiki/Git-Basics)
-- [Issue System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Issue-System-in-Github)
-- [Pull Request System in GitHub](https://github.com/bounswe/bounswe2017group3/wiki/The-Pull-Request-System-in-GitHub)
