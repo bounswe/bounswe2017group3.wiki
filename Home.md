@@ -30,6 +30,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 
 # Specifications
 - [Creating an Issue](https://github.com/bounswe/bounswe2017group3/wiki/Creating-an-Issue)
+- [Creating a Pull Request](https://github.com/bounswe/bounswe2017group3/wiki/Creating-a-Pull-Request)
 
 # Researches
 - [API Research](https://github.com/bounswe/bounswe2017group3/wiki/Api-Research)
