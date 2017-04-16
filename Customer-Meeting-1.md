@@ -26,4 +26,5 @@ BM 26
 
 ### Decisions
 
-- Template structure will be more detailed. Customer will be able to choose more than one template for his groups and events seperately.
+- Template structure will be more detailed. Customer will be able to choose more than one template for his groups and events separately.
+- Some technical issues on project plan and diagrams will be corrected.
