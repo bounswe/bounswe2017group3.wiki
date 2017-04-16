@@ -1,5 +1,5 @@
 ## Before Meeting
-- We have rewieved our repository on Github.
+- We have reviewed our repository on Github.
 
 ## Meeting Details
 
