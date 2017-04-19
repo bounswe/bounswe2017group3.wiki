@@ -17,6 +17,10 @@ This page contains the requirements of our test application, which is an event l
 - **1.1.2.3** Users shall be able to retrieve a specific event with a `GET` request to `/event/:eventID` endpoint.
 - **1.1.2.4** Users shall be able to delete their events with a `DELETE` request to `/event/:eventID` endpoint.
 - **1.1.2.5** Users shall be able to update their events with a `PUT` request to `/event/:eventID` endpoint that contains the new event information in the request body.
+- **1.1.2.6** Users shall be able to retrieve all users with a `GET` request to `/user/` endpoint.
+- **1.1.2.7** Users shall be able to retrieve users by id with a `GET` request to `/user/:userID` endpoint.
+- **1.1.2.8** Users shall be able to retrieve users by username users with a `GET` request to `/user/:userUsername` endpoint.
+- **1.1.2.9** Users shall be able to retrieve users by fullname with a `GET` request to `/user/:userFullname` endpoint.
 
 ### 1.2 System Requirements
 
