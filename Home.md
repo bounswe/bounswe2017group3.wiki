@@ -19,7 +19,7 @@ This is a course project for CmpE 352 & CmpE 451 at Boğaziçi University.
 - [Use Case Scenarios](https://github.com/bounswe/bounswe2017group3/wiki/Use-Case-Scenarios)
 - [Class Diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2017group3/wiki/Sequence-Diagrams)
-
+- [Test Cases](https://github.com/bounswe/bounswe2017group3/wiki/Test-Cases)
 # Mockups
 - [Web Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Web-Mockups)
 - [Mobile Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Mobile-Mockups)
