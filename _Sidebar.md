@@ -17,7 +17,7 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2017group3/wiki/Sequence-Diagrams)
 - [Test Cases](https://github.com/bounswe/bounswe2017group3/wiki/Test-Cases)
-- [API Requirements] (https://github.com/bounswe/bounswe2017group3/wiki/API-Requirements)
+- [API Requirements](https://github.com/bounswe/bounswe2017group3/wiki/API-Requirements)
 
 # Mockups
 - [Web Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Web-Mockups)
