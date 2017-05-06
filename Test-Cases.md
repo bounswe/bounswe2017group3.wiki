@@ -31,9 +31,9 @@ Guest/User should be able to see the search bar on the page.
 
 **Module Name:** Tagging 
 
-**Test Title:** User or moderator wants to tag an item.
+**Test Title:** User or moderator wants to tag their item.
 
-**Purpose:** To test whether a user or moderator create tags for an item.
+**Purpose:** To test whether a user or moderator create tags for their item.
 
 **Related Requirements:** Requirements 1.1.1.5.1.1, 1.1.1.5.1.2, 1.1.3.5, 1.2.1.2, 1.2.5.1
 
@@ -51,3 +51,7 @@ User or moderator should have a taggable item.
 
 | Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|#1|A valid user| User can add tags while creating an item| N/A | N/A | N/A|
+2|#2|A valid user with a taggable item| User can add tags the existing item| N/A | N/A | N/A|
+3|#3|A valid moderator| Moderator can add tags the group| N/A | N/A | N/A|
+4|#4|A set of items with multiple tags| Tags will have different and uniformly distributed colours| N/A | N/A | N/A|
