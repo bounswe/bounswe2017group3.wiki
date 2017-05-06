@@ -80,13 +80,16 @@
     - **1.1.1.5.1** Users shall be able to tag their items.
       - **1.1.1.5.1.1** Users shall be able to use an already existing tag or can create a new tag.
       - **1.1.1.5.1.2** Users shall be able to add a tag to an existing item if it is permitted. 
-    - **1.1.1.5.2** Users shall be able to search content by using tags.
   - **1.1.1.6 Ill Behavior**
     - **1.1.6.1** Users shall be able to report ill-behaving users.
-
+  - **1.1.1.7 Search**
+    - **1.1.7.1** Users shall be able to make a basic search.
+    - **1.1.7.2** Users shall be able to make an advanced search.
+      - **1.1.7.2.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
 #### 1.1.2 Guest Requirements
   - **1.1.2.1** Guests users shall be able to view public items and groups.
   - **1.1.2.2** Guests users shall be able to search public items and groups.
+
 
 #### 1.1.3 Moderator Requirements
   - **1.1.3.1** Moderators shall be able to warn ill-behaving users.
