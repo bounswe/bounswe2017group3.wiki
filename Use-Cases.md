@@ -124,7 +124,7 @@ None
 
 **3.** Actor clicks on the "Advanced Search" button to open the advanced search panel if he/she wants to use advanced search.
 
-**4.** Actor can filter results by selecting options which are searching by group, tag, user, event and keyword.
+**4.** Actor can filter results by selecting options which are searching by group, tag, user, event, time interval and keyword.
 
 **5.** Guests can only see the results whose privacy options are set to public.
 
@@ -132,7 +132,7 @@ None
 
 **Postcondition:**
 
-If user makes an advanced search, the system shows the filtered results. Keyword is added to the users search history. If guest makes a search, the system shows the results.
+If user makes an advanced search, the system shows the filtered results. The keyword is added to the user's search history. If guest makes a search, the system shows the results.
 
 ## Use Case 6 
 
