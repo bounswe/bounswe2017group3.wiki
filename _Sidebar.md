@@ -16,7 +16,7 @@
 - [Use Case Scenarios](https://github.com/bounswe/bounswe2017group3/wiki/Use-Case-Scenarios)
 - [Class Diagram](https://github.com/bounswe/bounswe2017group3/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2017group3/wiki/Sequence-Diagrams)
-- [Test Case](https://github.com/bounswe/bounswe2017group3/wiki/Test-Cases)
+- [Test Cases](https://github.com/bounswe/bounswe2017group3/wiki/Test-Cases)
 
 # Mockups
 - [Web Mockups](https://github.com/bounswe/bounswe2017group3/wiki/Web-Mockups)
