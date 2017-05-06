@@ -83,9 +83,9 @@
   - **1.1.1.6 Ill Behavior**
     - **1.1.6.1** Users shall be able to report ill-behaving users.
   - **1.1.1.7 Search**
-    - **1.1.7.1** Users shall be able to make a basic search.
-    - **1.1.7.2** Users shall be able to make an advanced search.
-      - **1.1.7.2.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
+    - **1.1.1.7.1** Users shall be able to make a basic search.
+    - **1.1.1.7.2** Users shall be able to make an advanced search.
+      - **1.1.1.7.2.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
 #### 1.1.2 Guest Requirements
   - **1.1.2.1** Guests users shall be able to view public items and groups.
   - **1.1.2.2** Guests users shall be able to search public items and groups.
