@@ -25,7 +25,7 @@ Guest/User should be able to see the search bar on the page.
 | Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
 | 1 | Find search box in page |  | | | | |
-| 2 | Type keyword and choose option sear++++++ching by group and event | keyword="badminton" |  
+| 2 | Type keyword and choose option searching by group and event | keyword="badminton" |  | | | |
 ## Test Case ID: TC_2
 
 **Test Priority:** High
