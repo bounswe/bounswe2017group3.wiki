@@ -25,7 +25,10 @@ Guest/User should be able to see the search bar on the page.
 | Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
 | 1 | Find search box in page |  | | | | |
-| 2 | Type keyword and choose option searching by group and event | keyword="badminton" |  | | | |
+| 2 | Type keyword | keyword="badminton" |  | | | |
+| 3 | Choose search by group and event options | search by group and event options selected| | | | |
+| 4 | Choose search by tag option | search by tag option selected | | | | |
+| 5 | Click 'Search' button | | Relevant search results and recommendations are displayed | | | |
 ## Test Case ID: TC_2
 
 **Test Priority:** High
