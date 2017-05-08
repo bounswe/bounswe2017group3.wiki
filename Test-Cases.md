@@ -88,3 +88,37 @@ A valid user/moderator.
 2|Enter text for his/her content|content = "Is there anyone who can play chess at 9 pm, tonight?"| | N/A | N/A | N/A|
 3|Add a tag to the content|tag= "chess"| | N/A | N/A | N/A|
 4|Click share button|| The content is created with the tag chess.| N/A | N/A | N/A|
+
+## Test Case ID: TC_4
+
+**Test Priority:** High
+
+**Module Name:** Sending Invitation to users.
+
+**Test Title:** User/moderator wants to invite users who permit to take invitation.
+
+**Purpose:** To test whether a user/moderator send invitations to users who permit to take invitation.
+
+**Related Requirements:** Requirements 1.1.3.4, 1.1.3.6, 1.1.1.4.5
+
+**Test Designed By:** Burak Tomruk
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+User should be a member/attendee or be a moderator of the related group/event.
+
+| Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Click on the "Invite" button on the group/event page.|| User/moderator is directed to "Invite" window | N/A | N/A | N/A|
+2|Type username to invite|username="Ahmet Demir"|typed username added to "Invite" window | N/A | N/A | N/A|
+3|Click "Send Invitation" button||Invitation is sent to "Ahmet Demir". | N/A | N/A | N/A|
+
+**Post-conditions:**
+
+New users will be notified about the invitation.
