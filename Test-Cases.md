@@ -273,3 +273,32 @@ There must exist a group with a moderator, and a previously warned user in that 
 **Post-conditions:**
 
 Banned user gets a notification in the system and an email stating that s/he is banned from the group.
+
+## Test Case ID: TC_9
+
+**Test Priority:** High
+
+**Module Name:** Contribution
+
+**Test Title:** User wants to add some annotation
+
+**Purpose:** To test if annotations can be added properly.
+
+**Related Requirements:** Requirements 1.1.1.4.1.
+
+**Test Designed By:** Mehmet Hakan Kurtoğlu
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+Valid user 
+| Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+| 1 | Open their item to be added annotation | Valid item that can be added annotation | | | | |
+| 2 | Click on the add annotation button |  | | | | |
+| 3 | Type annotation| text="some annotation" |  | | | |
