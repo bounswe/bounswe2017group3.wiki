@@ -93,7 +93,7 @@ A valid user/moderator.
 
 **Test Priority:** High
 
-**Module Name:** Sending Invitation to users.
+**Module Name:** Invitation
 
 **Test Title:** User/moderator wants to invite users who permit to take invitation.
 
@@ -127,7 +127,7 @@ New users will be notified about the invitation.
 
 **Test Priority:** High
 
-**Module Name:** Changing privacy setting of group
+**Module Name:** Group
 
 **Test Title:** Moderator wants to alter his/her group's privacy.
 
@@ -167,7 +167,7 @@ Only moderators of a group adjust privacy of the group.
 
 **Test Priority:** High
 
-**Module Name:** Changing privacy settings of event
+**Module Name:** Event
 
 **Test Title:** Event creator wants to alter his/her event's privacy.
 
@@ -199,4 +199,4 @@ Only event creator adjusts privacy of the event.
 6|Follow the steps between 1-3 and make the privacy public| privacy = "public" | N/A | N/A | N/A | N/A|
 7|Log out and log in as not a member of the group| N/A | N/A | N/A | N/A | N/A|
 8|Try to find the event| N/A | The event shall be seen. | N/A | N/A | N/A|
-9|Open event's home page| requestor = "user" or "member of the group" | "Change Privacy" button shall not occur. | N/A | N/A | N/A|
+9|Open event's home page| requester = "user" or "member of the group" | "Change Privacy" button shall not occur. | N/A | N/A | N/A|
