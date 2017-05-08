@@ -29,6 +29,11 @@ Guest/User should be able to see the search bar on the page.
 | 3 | Choose search by group and event options | Search by group and event options selected| N/A| N/A| N/A|N/A |
 | 4 | Choose search by tag option | Search by tag option selected |N/A | N/A|N/A |N/A |
 | 5 | Click 'Search' button | N/A| Relevant search results and recommendations are displayed |N/A |N/A |N/A |
+
+**Post-conditions:** 
+
+Guest/User should be able to find a group or an event which he/she is interested in.
+
 ## Test Case ID: TC_2
 
 **Test Priority:** High
