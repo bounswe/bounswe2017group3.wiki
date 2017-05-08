@@ -86,18 +86,18 @@
     - **1.1.1.7.1** Users shall be able to make a basic search.
     - **1.1.1.7.2** Users shall be able to make an advanced search.
       - **1.1.1.7.2.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
+
 #### 1.1.2 Guest Requirements
   - **1.1.2.1** Guests users shall be able to view public items and groups.
   - **1.1.2.2** Guests users shall be able to search public items and groups.
 
-
 #### 1.1.3 Moderator Requirements
-  - **1.1.3.1** Moderators shall be able to warn ill-behaving users.
-  - **1.1.3.2** Moderators shall be able to remove ill-behaving users (if the ill behavior persists).
+  - **1.1.3.1** Moderators shall be able to warn ill-behaving users in their group.
+  - **1.1.3.2** Moderators shall be able to remove (ban) ill-behaving users from their group - if the ill behavior persists.
   - **1.1.3.3** Creator of a group shall be the moderator of that group.
-  - **1.1.3.4** Moderators shall be able to add other moderators to the group.
-  - **1.1.3.5** Moderators shall be able to add tags to the group.
-  - **1.1.3.6** Moderators shall be able to add users to the group.
+  - **1.1.3.4** Moderators shall be able to add other moderators to their group.
+  - **1.1.3.5** Moderators shall be able to add tags to their group.
+  - **1.1.3.6** Moderators shall be able to add users to their group.
 
 
 ### 1.2 System Requirements
