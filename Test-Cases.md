@@ -311,14 +311,23 @@ Valid user
 ## Test Case ID: TC_10
 
 **Test Priority:** High
+
 **Module Name:** Content
+
 **Test Title:** User wants to post something on a group page.
+
 **Purpose:** To test if a user could create a post without any problems.
+
 **Related Requirements:** Requirements 1.1.1.4.1, 1.2.3.1 
+
 **Test Designed By:** Onur Orhan
+
 **Test Design Date:** 08/05/2017
+
 **Test Executed By:** N/A 
+
 **Test Execution Date:** N/A
+
 **Pre-conditions:** User should be a member of the particular group
 
 | Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
@@ -327,6 +336,6 @@ Valid user
 | 2 | Click the Create New Content button || Content creation window opens ||||
 | 3 | Enter text | content = “Could you find what Kasparov played here?” |||||
 | 4 | Click the Add Image button || Image URL box opens up ||||
-| 5 | Write URL | url = “https://s-media-cache-ak0.pinimg.com/236x/82/bd/ec/82bdec6ef678468077434b5aca220278.jpg” |||||
+| 5 | Write URL | url = imageUrl |||||
 | 6 | Add a tag | tag = “Kasparov” |||||
 | 7 | Click the Share button || The desired content is posted on the group page ||||
