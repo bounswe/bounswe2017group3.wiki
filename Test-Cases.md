@@ -227,7 +227,7 @@ Only event creator adjusts privacy of the event.
 There must exist a group with a moderator, and a user in that group.
 
 | Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
-| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+| - | ----------- | - | ----------- | ----------- | - | - |
 1|Open group's home page| N/A | "Manage the Group" button occurs.| N/A | N/A | N/A|
 2|Click the button "Manage the Group" | N/A | Moderator page opens. | N/A | N/A | N/A|
 3|Click the button "Warn user" | N/A | User list window shows up; there exists all users in the group and a "Warn" button after each user. | N/A | N/A | N/A|
