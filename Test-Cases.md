@@ -122,3 +122,81 @@ User should be a member/attendee or be a moderator of the related group/event.
 **Post-conditions:**
 
 New users will be notified about the invitation.
+
+## Test Case ID: TC_5
+
+**Test Priority:** High
+
+**Module Name:** Changing privacy setting of group
+
+**Test Title:** Moderator wants to alter his/her group's privacy.
+
+**Purpose:** To test whether a moderator is able to set privacy of the group.
+
+**Related Requirements:** Requirements 1.1.1.4.2.1, 1.2.1.1
+
+**Test Designed By:** Mert Kalaylıoğlu
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+There must exist a group.
+
+Only moderators of a group adjust privacy of the group.
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Open group's home page| N/A | "Manage the Group" button occurs.| N/A | N/A | N/A|
+2|Click the button "Manage the Group" | N/A | Moderator page opens. | N/A | N/A | N/A|
+3|Click the button "Change Privacy" | N/A | "Change Privacy" window shows up. | N/A | N/A | N/A|
+4|Click the button "Change Privacy" in the window | privacy = "private" | "Change Privacy" window closes. | N/A | N/A | N/A|
+5|Log out| N/A | Guest view opens. | N/A | N/A | N/A|
+6|Search the group| N/A | The group shall not be seen in the searches. | N/A | N/A | N/A|
+7|Follow the steps between 1-4 and make the privacy public| privacy = "public" | N/A | N/A | N/A | N/A|
+8|Log out| N/A | Guest view opens. | N/A | N/A | N/A|
+9|Search the group| N/A | The group shall be seen in the searches. | N/A | N/A | N/A|
+10|Open group's home page| requestor = "guest" or "user" or "member of the group" | "Manage the Group" button shall not occur. | N/A | N/A | N/A|
+
+
+## Test Case ID: TC_6
+
+**Test Priority:** High
+
+**Module Name:** Changing privacy settings of event
+
+**Test Title:** Event creator wants to alter his/her event's privacy.
+
+**Purpose:** To test whether an event creator is able to set privacy of the event.
+
+**Related Requirements:** Requirements 1.1.1.4.1.1, 1.2.1.1
+
+**Test Designed By:** Mert Kalaylıoğlu
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+There must exist an event.
+
+Only event creator adjusts privacy of the event.
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Open event's home page| N/A | "Change Privacy" button occurs.| N/A | N/A | N/A|
+2|Click the button "Change Privacy" | N/A | "Change Privacy" window shows up. | N/A | N/A | N/A|
+3|Click the button "Change Privacy" in the window | privacy = "private" | "Change Privacy" window closes. | N/A | N/A | N/A|
+4|Log out and log in as not a member of the group| N/A | N/A | N/A | N/A | N/A|
+5|Try to find the event| N/A | The event shall not be seen. | N/A | N/A | N/A|
+6|Follow the steps between 1-3 and make the privacy public| privacy = "public" | N/A | N/A | N/A | N/A|
+7|Log out and log in as not a member of the group| N/A | N/A | N/A | N/A | N/A|
+8|Try to find the event| N/A | The event shall be seen. | N/A | N/A | N/A|
+9|Open event's home page| requestor = "user" or "member of the group" | "Change Privacy" button shall not occur. | N/A | N/A | N/A|
