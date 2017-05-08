@@ -339,3 +339,35 @@ Valid user
 | 5 | Write URL | url = imageUrl |||||
 | 6 | Add a tag | tag = “Kasparov” |||||
 | 7 | Click the Share button || The desired content is posted on the group page ||||
+
+## Test Case ID: TC_11
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** User wants to create an interest-specific group.
+
+**Purpose:** To test if a user could create a group without any problems.
+
+**Related Requirements:** Requirement 1.1.1.4.2 
+
+**Test Designed By:** Hatice Esra Aydemir
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:** Valid User
+
+| Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+| 1 | Click the create group button on the main page |N/A| Create group page opens |N/A|N/A|N/A|
+| 2 | Enter group name | content = "Chess" |N/A|N/A|N/A|N/A|
+| 3 | Click the upload an image button |N/A| Image URL box opens up |N/A|N/A|N/A|
+| 4 | Enter group info | content = “This group is for all chess players.” |N/A|N/A|N/A|N/A|
+| 5 | Click the add tags button |N/A| Add tags box opens up |N/A|N/A|N/A|
+| 6 | Click the invite button |N/A|Invite box opens up|N/A|N/A|N/A|
+| 7 | Click create group button |N/A|Newly created group page of "Chess" group opens|N/A|N/A|N/A|
