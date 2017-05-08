@@ -58,6 +58,7 @@ User/moderator should have an existing taggable item.
 1|View his/her preexisted item|A valid user with preexisted taggable item.| N/A | N/A | N/A | N/A|
 2|Edit the post|A valid user with preexisted taggable item.|User can edit the post. | N/A | N/A | N/A|
 3|Add a tag|tag= "chess"|The chess tag will be added among tags of the item. | N/A | N/A | N/A|
+
 ## Test Case ID: TC_3
 
 **Test Priority:** High
@@ -200,3 +201,75 @@ Only event creator adjusts privacy of the event.
 7|Log out and log in as not a member of the group| N/A | N/A | N/A | N/A | N/A|
 8|Try to find the event| N/A | The event shall be seen. | N/A | N/A | N/A|
 9|Open event's home page| requester = "user" or "member of the group" | "Change Privacy" button shall not occur. | N/A | N/A | N/A|
+
+## Test Case ID: TC_7
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** Group moderator wants to warn a user
+
+**Purpose:** To test whether a group moderator is able to warn a user
+
+**Related Requirements:** Requirements 1.1.3.1
+
+**Test Designed By:** Samed Düzçay
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+There must exist a group with a moderator, and a user in that group.
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Open group's home page| N/A | "Manage the Group" button occurs.| N/A | N/A | N/A|
+2|Click the button "Manage the Group" | N/A | Moderator page opens. | N/A | N/A | N/A|
+3|Click the button "Warn user" | N/A | User list window shows up; there exists all users in the group and a "Warn" button after each user. | N/A | N/A | N/A|
+4|Click the "Warn" button of the first user in the window | N/A | User list window closes. | N/A | N/A | N/A|
+
+**Post-conditions:**
+
+Warned user gets a notification in the system and an email stating that s/he is warned in the group.
+
+## Test Case ID: TC_8
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** Group moderator wants to ban a user
+
+**Purpose:** To test whether a group moderator is able to ban a user
+
+**Related Requirements:** Requirements 1.1.3.2, 1.1.3.1
+
+**Test Designed By:** Samed Düzçay
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+There must exist a group with a moderator, and a previously warned user in that group.
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Open group's home page | N/A | "Manage the Group" button occurs.| N/A | N/A | N/A|
+2|Click the button "Manage the Group" | N/A | Moderator page opens. | N/A | N/A | N/A|
+3|Click the button "Ban user" | N/A | User list window shows up; there exists previously warned users and a "Ban" button after each user. | N/A | N/A | N/A|
+4|Click the "Ban" button of the first user | N/A | User list window closes. | N/A | N/A | N/A|
+5|Log out and log in as the banned user | N/A | User home page opens. "My Groups" window shall not contain the group. | N/A | N/A | N/A|
+6|Try to find the group| N/A | The group shall not be seen in the results. | N/A | N/A | N/A|
+
+**Post-conditions:**
+
+Banned user gets a notification in the system and an email stating that s/he is banned from the group.
