@@ -261,6 +261,8 @@ Warned user gets a notification in the system and an email stating that s/he is 
 
 There must exist a group with a moderator, and a previously warned user in that group.
 
+**Post-conditions:**
+
 | Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
 1|Open group's home page | N/A | "Manage the Group" button occurs.| N/A | N/A | N/A|
@@ -269,9 +271,6 @@ There must exist a group with a moderator, and a previously warned user in that 
 4|Click the "Ban" button of the first user | N/A | User list window closes. | N/A | N/A | N/A|
 5|Log out and log in as the banned user | N/A | User home page opens. "My Groups" window shall not contain the group. | N/A | N/A | N/A|
 6|Try to find the group| N/A | The group shall not be seen in the results. | N/A | N/A | N/A|
-
-**Post-conditions:**
-
 Banned user gets a notification in the system and an email stating that s/he is banned from the group.
 
 ## Test Case ID: TC_9
@@ -296,9 +295,10 @@ Banned user gets a notification in the system and an email stating that s/he is 
 
 **Pre-conditions:**
 
-Valid user 
-| Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+Valid user
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
-| 1 | Open their item to be added annotation | Valid item that can be added annotation | | | | |
-| 2 | Click on the add annotation button |  | | | | |
-| 3 | Type annotation| text="some annotation" |  | | | |
+1|Open their item to be added annotation | Valid item that can be added annotation |N/A | N/A | N/A | N/A|
+2|Click the add annotation button | N/A | N/A | N/A | N/A | N/A|
+3|Type annotation | text="some annotation" | N/A | N/A | N/A | N/A|
