@@ -371,3 +371,41 @@ Valid user
 | 5 | Click the add tags button |N/A| Add tags box opens up |N/A|N/A|N/A|
 | 6 | Click the invite button |N/A|Invite box opens up|N/A|N/A|N/A|
 | 7 | Click create group button |N/A|Newly created group page of "Chess" group opens|N/A|N/A|N/A|
+
+
+## Test Case ID: TC_12
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** User wants to create an event
+
+**Purpose:** To test if a user could create an event successfully.
+
+**Related Requirements:** Requirements 1.1.1.4.1
+
+**Test Designed By:** Mehmet Çalım
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A 
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+There must exist a group with a user in that group.
+
+| Steps	| Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| - | ----------- | - | ----------- | ----------- | - | - |
+1|Open group's home page| N/A | "Create Event" button occurs.| N/A | N/A | N/A|
+2|Click the button "Create Event" | N/A | Create Event page opens. | N/A | N/A | N/A|
+3|Enter event name | content = "Seminar" | N/A | N/A | N/A | N/A|
+4|Enter city of Place | content = "İstanbul" | N/A | N/A | N/A | N/A|
+5|Choose a place | N/A | N/A | N/A | N/A | N/A|
+6|Enter starting date | content = "10/06/2017 09:30" | N/A | N/A | N/A | N/A|
+7|Enter end date | content = "10/06/2017 12:30" | N/A | N/A | N/A | N/A|
+8|Enter Event info | content = "The seminar is organized for guiding beginner players." | N/A | N/A | N/A | N/A|
+9|Click the button "Invite your friends or other people" | N/A | Invite window opens. | N/A | N/A | N/A|
+10|Click the button "Create Event" | N/A | Event page of "Seminar" opens with the right information | N/A | N/A | N/A|
