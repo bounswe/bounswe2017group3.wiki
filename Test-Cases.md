@@ -409,3 +409,36 @@ There must exist a group with a user in that group.
 8|Enter Event info | content = "The seminar is organized for guiding beginner players." | N/A | N/A | N/A | N/A|
 9|Click the button "Invite your friends or other people" | N/A | Invite window opens. | N/A | N/A | N/A|
 10|Click the button "Create Event" | N/A | Event page of "Seminar" opens with the right information | N/A | N/A | N/A|
+
+## Test Case ID: TC_13
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** User wants to follow a group.
+
+**Purpose:** To test whether a user is able to follow a group.
+
+**Related Requirements:** Requirements 1.1.1.4.5 
+
+**Test Designed By:** Uğurcan Arıkan
+
+**Test Design Date:** 09/05/2017
+
+**Test Executed By:** N/A
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:**
+
+A valid user who is not already following the group.
+
+| Steps	| Test Steps  | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------ | ----------- | ------------ | ----------- | ----------- | ----------------- | ------------ |
+1|Open the group page | N/A | "Follow" botton appears on the screen| N/A | N/A | N/A|
+2|Click the "Follow" button| N/A | "Follow" button changes to "Following" sign | N/A | N/A| N/A
+
+**Post-conditions:**
+
+User will start to follow the group. 
