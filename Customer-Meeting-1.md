@@ -17,10 +17,10 @@ BM 26
 - Özlem Şimşek (Customer)
 
 ### Objective
-- The aim of the meeting is to check validity of our previous work (including project plan, requirements and diagrams).
+- The aim of the meeting is to check the validity of our previous work (including project plan, requirements, and diagrams).
 
 ### Agenda
-- Rewieved our Github repository with our customer.
+- Reviewed our Github repository with our customer.
 - Got feedback from the customer.
 - Discussed the indecisive cases of our work.
 
