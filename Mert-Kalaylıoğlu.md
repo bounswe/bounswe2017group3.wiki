@@ -1,4 +1,3 @@
-![MertKalaylioglu](https://avatars0.githubusercontent.com/u/25799137?v=3&u=dad2d729fe15dce6d55c3e6c1d8cabcdf0d1f5bf&s=400)  
 # Skills  
 ## Education    
 Graduated from Industrial Engineering Undergraduate Program of ITU,  
